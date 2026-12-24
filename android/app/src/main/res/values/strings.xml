@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">好孕护航</string>
+    <string name="title_activity_main">好孕护航</string>
+    <string name="package_name">com.fan.pregnancycare</string>
+    <string name="custom_url_scheme">com.fan.pregnancycare</string>
+</resources>

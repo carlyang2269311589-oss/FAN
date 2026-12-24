@@ -1,0 +1,10 @@
+{
+  "appId": "com.fan.pregnancycare",
+  "appName": "好孕护航",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#F6F4F0",
+    "allowMixedContent": false
+  }
+}

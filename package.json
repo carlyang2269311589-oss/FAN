@@ -1,0 +1,17 @@
+{
+  "name": "haoyun-huhang",
+  "version": "1.0.0",
+  "description": "好孕护航 — 100% 离线可用的孕期陪伴应用（给 Fan）",
+  "private": true,
+  "scripts": {
+    "brand:android": "node scripts/apply-android-branding.mjs",
+    "cap:sync": "npx cap sync android && node scripts/apply-android-branding.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.6.11",
+    "@capacitor/core": "7.6.11"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.6.11"
+  }
+}

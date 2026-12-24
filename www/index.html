@@ -1,0 +1,3457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#F6F4F0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="好孕护航">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23D48F82'/%3E%3Cstop offset='100%25' stop-color='%23B86D60'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M32 48s-15-9.4-19.5-18.2c-3.1-6.2.4-14.2 7.4-15.2 4-.6 7.8 1.5 10.1 4.6 2.3-3.1 6.1-5.2 10.1-4.6 7 1 10.5 9 7.4 15.2C47 38.6 32 48 32 48z' fill='%23FAF7F4'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" id="appleTouchIcon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAOuklEQVR42u3d2W7jOBoF4HrUWXtmumuvVCV29qSS1L68TW/VXdltS07P9igDDDA3Hli2LJH8Sf6kJEukzsW5azQg1IeDQ8mR7v3749FMyYfD2b84eX8g5J+mvNsn8w8qb/eM+XueN7us/DbP6x1eXm1nuePkbChkWku2F3lly06R17bsWpMq2VHzSs72LMlzVs5wkdPhbJJlsMhJnq0s45d5Nhc5nudFltE8R8+LHM6zMbvNc/CsyP48T2c3+09n94A5NMwcyLveSbXR405I2C6oNxXUC9Ay6jJoGTUFGpg7jLkC5DfuSd8wcWeg89CoJwbU4xO6pUcU6sPnDqCBOWDMLoD3mFmiNuLmoN42oh7bUEugTbOjAA3M3cfsDXmvUtJVTLgXsBMZdgn1xIa6vKePF3Fq6RVoYA4fsyvit5YYYe8ZYSeGttah1rW06+zIQANzW5iHnpg9ICto9xlRgacM2IkB9YRCnYGmUY80qG81s4MHGpibw3xWF2Yb4v0asvh/pTrYAmoZdrmlLahZoOmWvtl/ZgENzA1hHjaHuXbIalIGbB3qFegzcXpYW7oyaGBuFrMJtA9mDuR3cg4MWf43WtQ62GXQFtSllh4rLb2lbelbBfUS9IEONDA3iNm1nSnMula2IT6oEB1qCrYZ9cSIWmzpEdHSt5qWpkEDc/OYz5rFfDfPuzwHxnjhZqJONKgnJOrBbHyqtvSIaGk+aGB2w3xaSh3trJsaxokhQX7Lg3z3Ps/hKlMhPNipHBPq0t0PqqXHxPQoQG+KoMuoSdDAzMd8OiBSBbShnanNLGG+47ayBFiXKRUDbBPq5A2/pccCak1LU6APZdDAXBHzgNnUhrnhMjW0mKtBZsHW4K6MmtXS+tlxc7CxBA3MNWDmtrRvO3ti9oTMQy3CTg2ok3mI6TEhpkfW0tzZYQMNzFUw1wWat5uNmDmQPxzx8v5oNs1ib2tX1BOipanZMWLMDgU0MFfFbANNzQ2HdqZ2sytmLmIi0w8G2GXQGtSJgjoHLbb0mJgdI2J23EotLYAG5uqY0yzDWXq2iB9oh6nhgrkCZAW1DvZygpCoSdB0S4+Jlh4Rs0MBfbgEDcz+mFMyBWoRt8Nh0KedvTEfW6JB/YFGnTqh5rR0DlpsaRr0hgE0MDtC1oNOvUC7trML5iXWj8xIuKemtjagplp6orT0sGjp5ewYnRhAH3FAA7MnZj3o1HduyO1cCbMDYgPsqQW1FXQJ9YQxO+ygnxtAA7Mn5CZB7+tBU1OjCcwSbB/UCdHSkzLqHPQZA7Q0O2jQwFwRsxl0yga9ZwBtaWcvzC8NcUFdBl1C/fZA29IToqVV0INiRy8PhnbQwFwDZjvo1GU/y7/XsLWzE2YJ7iciFtxTGXWppVOXllZAbws7WgD9kgMamGvC7AuaNzdU0LZ2tmD+xIwG9dSAOtW0NGd2kKBPuKCBuUbMJtQF6NQbtGM714GZhG1DrW/pxDY7ZNCnNYAG5g6CfieD9mlnT8gG1AXoY0ZL56D37aDPagINzEROtkqpB3TqeiB0Be3czCeamFFPqZY2zI6EmB3ywbA20MBsguyCmgc6rQu0Rzv/tspJljtraNRTQ0un8uyoCfQtBzQwczFzUNcAmjgQskEzpkYZsxdqGfRHE+gCtRZ0CfVY2tE20DcyaGB2xeyDmgadskEXP9O0HghZoE9U0J+lMFBPlZZ2Bb1XL2hg9sVsQ02APlsHaN52VkB/JkB/bhJ0gZoHeuAJGpjXB3qFWrehadDTyqAXOMuYtaBNqEnQBWoO6EmjoIG5RtRDCbUZdNokaNMdjc+MGFp6atjRad7StYB2nRzAzE6ixGdH60Cb70O3AvqzO+jUE/RYAj2SQN9KoG9I0D3F/L///ieLH2IVdXK6iDtoTUvrQGeoVdD59XAnx7pBJ16gB46gI8ec/yNXSeIIOvE4GK7e3mkAXce1kA9RPCfH9JN+Q6fEhk6IuxyT1zrQw/pBh4q5jn94P9wi6kRBbd/RMugmr6UyaMOhMH1vB03uZ+nBSm2gQ8Pc5D88H7cKOnHc0XPQbVyL/4HwpXlulEG/NYMeW+5w3M5zvASdYX6xxLwAfT3/I1lgrhu2CjrRtrS4o9u+jjuHp4VTJ9B5O7uBHllBi+1Mgg4Jc9sAaNh0S+efOKNmR9euwx/z8QKz9kB44HmHY8CaGwpoYG4K9VBFvQTd1evgYebNjUS7nwvQY8dbdjcS6GsZdCiYuwpAha1v6flb7EO5DmEzu7az79w4W2IuHQhvXUADc0OoNaBDuw5jM7PbuZgbk1r28wtlblzPv7ECzOtFHep1sDDrQL91mxsjCTS3nQvQwLwW1KFfB4352IxZAs1uZ4+5sQANzIgTan/MPu1svf+cY85AP+WBxt0MZAX6g2VmaO9sMNpZAe3WzizQwIyoqLmYqalRoZ2rggZmRBcXzFQ7j63tnB8Gt9iYr0yg+/44G7GAroB58op7Z8NtblztaUADM8JDnT/a5mA2tfPQ0s6bS8zFYfBaOAw+y9qZBN2Fn4ACSyCgy5BdMTu08w2zna/2noiggRlxvsdeF2brfWe5nTeUdhZA9+HH+UgDoMuQjZgNu9k0NaR2vja08wo0MCPVUEsPThiYK08Nop2vdp/M7nXpbwCBI1DQ5Vb2xbyaGoaD4KF+aswxX+0+nt2L7Q9akfVHxLxr3MzkAxTfqSGBvmSDBmbEhvq1I+bTgcPUMB8Ec8w80Gt6bwZQhA6aeGhSCTNzapRB79hAr/ElMEARPmgRsjtmYTc7To055sudRwbQa36jEVCEHXsrazYzC7N9aphBAzPig7oEuXHMRDvToFt41xwwxAVagMzBTB0Ctbv5qRbz5bYMuqUXJwJDLKANkMv3mQ3NrMVsmRpzzBfbD0ugO/AWUCTsUAc/sZXLP9bnYebs5nnmmAvQLb+fGRhiAT3gtXL51pwL5r055icE5jLoDrxsHBgiAX0i/2KuXsy63Zxjvhg+WIBu+835wBALaD1kHeYMci2Yl6C78BkIYIgjLpB1t+aMmIlDYBkzD/QavmkCDLGAFiELP85nYL7iYt6hMZ8PbKDX9IEeYIgEdBmyppVv5ImhuzXHwbxdwpyBvm8AvcavTQFDLKAJyKZWrgnzxRKzHvSaP50GDHFEB1lsZd1ero6ZBt3CdwCBIRbQDMjkr+bKD02IuxlMzOdbMuiWPmoJDJGAZkF2mxjC3QwF8wMB8/nWdyXQLWFOADoi0BulP2RVIZOtXCPmAnSLmAE6nlghE61cGfOgwPw1A90y5uTlJjBEA5oJ2dTK0m8zyveZlc0sYf66KYFuAzNARwS6BNk0L65yyFUwb6mYv25+W4BuCzNQi7nafkgmDMw2yHIrmyaG+tDEhnkFum3MAK2HHArqawpxCbKpld32sh5zBroLmPsOmoO566DrgVwNsxn0GjH3FTQXchigHSCzMNOHPxPmry/+pgG9Zsx9RO2Kucugy4irQ+Zg/pbETINuCXMIoKsg8wEcTDszIV+WIUtb2TYxOJh/VUC3iDk5fhH1oS1m0ORdCyNkCvN9815mYBZBt4x5EgFoE7xYMWegZcROkBkTg4m5AN0BzJOOo66KsBeYtwvIlxbIFwNzKxsPf0vMvxK51yXMMYGWMcaIOQMtIbZCpuaF1MrGvWzArAXdFuZYUceL+aET5AsScrWJIeT5X1XQbWPuO+iQbj0KkHWIdZA9WtmGWQHdBcyxHA5jbeVyOJAvGJDrwiyA7grmPqIO8cGQHrEJsmMrO2Jege4a5snR8yif9IUM2AraETK3lV0wZ6C7iDlPrKijwrxE7AL5nNnKrphV0B3CPA4AdIw/MmKBHoiQL5wgV5wYBsy/CKA7hnkcMeqwMZsgf2dM5Va2YC5AdxRzSKBdgMcAujbINWJegO4w5tBRU7BDx+wC+XxzvZhZoNvGDNDdCRuyYyvXhfmXjb+YQXcB8/hwIwtAt4x5iwf53Aa5QcxG0F3CHCromPYzB3LbmLWgu4Y5VNSxgK6lldeAmQTdVcwjgO4m6A5hVkB3GfMoQNRRY+ZOjDViFkCHgDk01KGDDg3zCnRImAG6ZdAdxpyBDg3z6OBZFuxnYNaDDgxzCKhDBh0q5i8Z6EAxdx11qKBDxswH3VHMIUyP4HdzQJi/PPuGAbrDmG+XAURgnmO2gw4AM1ADc47ZDDogzLf7T7MAZr8x60EHiBmogZkGHTBmoO43ZhV0BJgB2hN0BJhF0JFgBur+Yi5AR4b5Zp69J4DbM8wL0JFizgPA/cGcgY4ZM1D3C/OXp39mgg4YM1D3B/PPLNARYO476r5gtoOOCHNfUfcJsxl0hJhvdh/PrpfBQ5P4MOtBR445dtR9xUyD7gnmWFH3GbMKumeYY0Pdd8wi6J5izrLzCJgjwFyA7jnmcvCqgXAxL0AD8ypXywBzmJgF0MAsBpjDw/zzkz8tQAOzPng9VziYM9DAbEjH3qcBzGbMZtDA3KmXxACzHfNPWtDATOayBdi1vDW/J5hp0MCsxXy5ZtTA7IZZBQ3MVsyrDB90/3smPcMsggZmJ8x5gLk7mAvQwOyFuU7Y3E+mAbMe8wI0MFfGXBU1MNeDmQQNzH6YL/IM7tcLGZjZmH96/EcRNDBXx5wHmNePWQANzPVhtqEG5mYwr0ADc/2YdaiBuTnMGWhgbg6zjBqYm8WsBw3MtWGe53weYG4c848kaGAG5kAxq6CBGZgDxiyCBmZgDhxzARqYgTkCzAvQwAzMkWA2ggZmYA4N84+P/kCDBmZgDhEzCRqYgTlUzApoYAbmkDELoIEZmEPHvAINzMAcA+YMNDADcyyYVdDADMwBY/5BAA3MwBw45gI0MANzBJgXoIEZmCPBzAINzMAcCuYfHv7eDBqYgTkkzEbQwAzMoWHWggZmYA4RMwkamIE5VMwKaGAG5pAxC6CBGZhDx7wCDczAHAPmDDQwA3MsmBeggRmYI8H8vRNoYAbmjmP+/sHvmKCBGZgDwMwDDczAHAhmO2hgBuaAMJtBAzMwB4Z5nv8DGRcQE9M+/ZAAAAAASUVORK5CYII=">
+<title>好孕护航 · 孕期陪伴</title>
+<style>
+:root {
+  --bg: #F6F4F0;
+  --surface: #FFFFFF;
+  --surface-subtle: #FAF7F4;
+  --field-bg: #F2F0EC;
+  --segment-bg: #ECE9E3;
+  --icon-btn-bg: #EAE7E1;
+
+  --accent: #C47B6E;
+  --accent-pressed: #AD6558;
+  --accent-tint: #F7ECE9;
+
+  --text: #1D1D1F;
+  --text-sub: #6E6E73;
+  --text-muted: #9A9AA0;
+  --hairline: rgba(60, 60, 67, 0.08);
+
+  --safe: #3F7D5E;
+  --safe-bg: #ECF5F0;
+  --warn: #A6722E;
+  --warn-bg: #FAF2E6;
+  --danger: #D14343;
+  --danger-bg: #FCEFEF;
+
+  --shadow: 0 2px 12px rgba(29, 29, 31, 0.04);
+  --shadow-seg: 0 1px 4px rgba(29, 29, 31, 0.08);
+  --radius: 20px;
+  --radius-lg: 22px;
+  --radius-sm: 14px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --nav-h: 62px;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--text);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+/* App Shell */
+.app-shell {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* iOS Large Title Topbar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(246, 244, 240, 0.84);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: calc(14px + var(--safe-top)) 18px 12px;
+  border-bottom: 0.5px solid var(--hairline);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.topbar-titles {
+  min-width: 0;
+}
+
+.topbar-eyebrow {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-sub);
+  letter-spacing: 0.02em;
+  margin-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topbar-large-title {
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.18;
+  color: var(--text);
+  margin: 0;
+}
+
+.icon-btn {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 50%;
+  background: var(--icon-btn-bg);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  transition: transform 0.14s ease, opacity 0.14s ease;
+  flex-shrink: 0;
+}
+
+.icon-btn:active {
+  transform: scale(0.94);
+  opacity: 0.78;
+}
+
+/* Main Content */
+.main {
+  flex: 1;
+  padding: 16px 16px calc(var(--nav-h) + var(--safe-bottom) + 28px);
+}
+
+.page {
+  display: none;
+  animation: fadeIn 0.2s ease;
+}
+
+.page.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+}
+
+.card-grouped {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 4px 18px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+}
+
+/* Home Hero Light Highlight White Card */
+.card-hero {
+  background:
+    radial-gradient(circle at 92% 8%, rgba(196, 123, 110, 0.12) 0%, rgba(196, 123, 110, 0.03) 34%, rgba(255, 255, 255, 0) 62%),
+    var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 20px 18px 18px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+}
+
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.hero-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-sub);
+  margin-bottom: 4px;
+}
+
+.hero-week {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.12;
+  color: var(--text);
+}
+
+.hero-pill {
+  background: var(--accent-tint);
+  color: var(--accent);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hero-countdown {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--text-sub);
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-countdown strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.progress-wrap {
+  margin-top: 16px;
+}
+
+.progress-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 7px;
+}
+
+.progress-track {
+  height: 5px;
+  border-radius: 999px;
+  background: #F0ECE6;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: width 0.35s ease;
+}
+
+.fruit-box {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-subtle);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fruit-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 1px 4px rgba(29, 29, 31, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.fruit-title {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.fruit-desc {
+  font-size: 13px;
+  color: var(--text-sub);
+  margin-top: 2px;
+  line-height: 1.45;
+}
+
+/* Section Headers */
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-accent { background: var(--accent-tint); color: var(--accent); }
+.badge-safe { background: var(--safe-bg); color: var(--safe); }
+.badge-warn { background: var(--warn-bg); color: var(--warn); }
+.badge-danger { background: var(--danger-bg); color: var(--danger); }
+.badge-muted { background: var(--field-bg); color: var(--text-sub); }
+
+/* Quick Action Grid */
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.quick-btn {
+  background: var(--surface);
+  border-radius: 18px;
+  padding: 14px 8px;
+  min-height: 86px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: var(--shadow);
+  transition: transform 0.14s ease, opacity 0.14s ease;
+}
+
+.quick-btn:active {
+  transform: scale(0.97);
+  opacity: 0.85;
+}
+
+.quick-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quick-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  text-align: center;
+}
+
+/* Next Checkup (No box-in-box) */
+.next-checkup-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.next-checkup-meta {
+  font-size: 13.5px;
+  color: var(--text-sub);
+  margin-bottom: 6px;
+}
+
+.next-checkup-date {
+  font-size: 13.5px;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* iOS Matte Flat Buttons */
+.btn {
+  min-height: 46px;
+  padding: 10px 16px;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  transition: transform 0.14s ease, background-color 0.14s ease, opacity 0.14s ease;
+  text-decoration: none;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #FFFFFF;
+}
+
+.btn-primary:active {
+  background: var(--accent-pressed);
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: #FFFFFF;
+}
+
+.btn-danger:active {
+  opacity: 0.88;
+}
+
+.btn-soft {
+  background: var(--accent-tint);
+  color: var(--accent);
+}
+
+.btn-soft:active {
+  opacity: 0.82;
+}
+
+.btn-outline {
+  background: var(--field-bg);
+  color: var(--text);
+}
+
+.btn-outline:active {
+  opacity: 0.8;
+}
+
+.btn-sm {
+  min-height: 44px;
+  padding: 8px 14px;
+  font-size: 14px;
+  border-radius: 999px;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.btn-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-row > .btn {
+  flex: 1;
+  min-width: 112px;
+}
+
+/* Borderless Soft Warm-Gray Inputs */
+.field {
+  margin-bottom: 12px;
+}
+
+.field:last-child {
+  margin-bottom: 0;
+}
+
+.field-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-sub);
+  margin-bottom: 6px;
+}
+
+.input, .textarea, .select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: none;
+  background: var(--field-bg);
+  color: var(--text);
+  outline: none;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.input::placeholder, .textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.input:focus, .textarea:focus, .select:focus {
+  background: var(--surface);
+  box-shadow: 0 0 0 2px rgba(196, 123, 110, 0.30);
+}
+
+.textarea {
+  min-height: 82px;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* Timeline / Checkup Items */
+.summary-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+}
+
+.checkup-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+
+.checkup-card.done {
+  opacity: 0.86;
+}
+
+.checkup-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.check-toggle {
+  min-width: 44px;
+  min-height: 44px;
+  margin: -10px 0 -10px -10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.check-box {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.8px solid #D0CCC6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  transition: all 0.15s ease;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.checkup-card.done .check-box,
+.bag-item.done .check-box {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+}
+
+.checkup-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.checkup-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.checkup-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.checkup-card.done .checkup-name {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+.checkup-brief {
+  font-size: 13.5px;
+  color: var(--text-sub);
+  margin-top: 4px;
+}
+
+.checkup-controls {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 0.5px solid var(--hairline);
+  display: grid;
+  gap: 10px;
+}
+
+.tips-toggle {
+  min-height: 44px;
+  width: 100%;
+  padding: 8px 13px;
+  border-radius: 12px;
+  background: var(--surface-subtle);
+  color: var(--text-sub);
+  font-size: 13.5px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tips-body {
+  display: none;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface-subtle);
+  font-size: 13.5px;
+  color: var(--text-sub);
+}
+
+.tips-body.open {
+  display: block;
+}
+
+.tips-body ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.tips-body li {
+  margin-bottom: 5px;
+}
+
+.tips-body li:last-child {
+  margin-bottom: 0;
+}
+
+/* iOS Segmented Control in Tools */
+.pill-tabs {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  padding: 4px;
+  margin-bottom: 14px;
+  background: var(--segment-bg);
+  border-radius: 14px;
+  scrollbar-width: none;
+}
+
+.pill-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.pill-tab {
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 11px;
+  background: transparent;
+  color: var(--text-sub);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.pill-tab.active {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-seg);
+}
+
+.tool-panel {
+  display: none;
+}
+
+.tool-panel.active {
+  display: block;
+}
+
+/* Diet Guide (Inset Grouped Rows) */
+.filter-row {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.chip {
+  min-height: 44px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--field-bg);
+  color: var(--text-sub);
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.chip.active {
+  background: var(--accent-tint);
+  color: var(--accent);
+}
+
+.chip.active-safe {
+  background: var(--safe-bg);
+  color: var(--safe);
+}
+
+.chip.active-warn {
+  background: var(--warn-bg);
+  color: var(--warn);
+}
+
+.chip.active-danger {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.food-item {
+  padding: 13px 0;
+  border-bottom: 0.5px solid var(--hairline);
+}
+
+.food-item:last-child {
+  border-bottom: none;
+}
+
+.food-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.food-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.food-note {
+  font-size: 13.5px;
+  color: var(--text-sub);
+  line-height: 1.5;
+}
+
+/* Hospital Bag */
+.bag-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 0;
+  border-bottom: 0.5px solid var(--hairline);
+}
+
+.bag-item:last-child {
+  border-bottom: none;
+}
+
+.bag-text {
+  flex: 1;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.bag-item.done .bag-text {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+.del-btn {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 50%;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.del-btn:active {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+/* Kick & Contraction Timer */
+.timer-display {
+  text-align: center;
+  padding: 18px 12px 14px;
+  margin-bottom: 10px;
+}
+
+.timer-clock {
+  font-size: 46px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  line-height: 1.1;
+}
+
+.timer-sub {
+  font-size: 13px;
+  color: var(--text-sub);
+  margin-top: 8px;
+}
+
+.kick-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 12px 0 16px;
+  padding: 12px 0;
+  border-top: 0.5px solid var(--hairline);
+  border-bottom: 0.5px solid var(--hairline);
+}
+
+.stat-box {
+  text-align: center;
+  padding: 4px 8px;
+}
+
+.stat-box:first-child {
+  border-right: 0.5px solid var(--hairline);
+}
+
+.stat-num {
+  font-size: 26px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.stat-lbl {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+.kick-tap-btn {
+  width: 100%;
+  min-height: 58px;
+  border-radius: 16px;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-size: 17px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-bottom: 12px;
+  transition: transform 0.14s ease, background-color 0.14s ease;
+}
+
+.kick-tap-btn:active {
+  transform: scale(0.97);
+  background: var(--accent-pressed);
+}
+
+/* Pure CSS iOS Toggle Switch */
+.switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  margin-bottom: 10px;
+  border-top: 0.5px solid var(--hairline);
+  border-bottom: 0.5px solid var(--hairline);
+  font-size: 14px;
+  color: var(--text-sub);
+  cursor: pointer;
+}
+
+.switch-row strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.ios-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+.ios-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.ios-slider {
+  position: absolute;
+  inset: 0;
+  background: #DFDDD8;
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+}
+
+.ios-slider::before {
+  content: "";
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  left: 2px;
+  top: 2px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  box-shadow: 0 2px 5px rgba(29, 29, 31, 0.18);
+  transition: transform 0.2s ease;
+}
+
+.ios-switch input:checked + .ios-slider {
+  background: var(--accent);
+}
+
+.ios-switch input:checked + .ios-slider::before {
+  transform: translateX(20px);
+}
+
+.history-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 0;
+  border-bottom: 0.5px solid var(--hairline);
+}
+
+.history-item:last-child {
+  border-bottom: none;
+}
+
+.history-main {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.history-meta {
+  font-size: 13px;
+  color: var(--text-sub);
+  margin-top: 3px;
+}
+
+/* Emergency Medical-Grade Inset Grouped Card */
+.signal-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 0.5px solid var(--hairline);
+}
+
+.signal-row:last-child {
+  border-bottom: none;
+  padding-bottom: 2px;
+}
+
+.signal-num {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.signal-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.signal-desc {
+  font-size: 13.5px;
+  color: var(--text-sub);
+  margin-top: 3px;
+  line-height: 1.5;
+}
+
+.signal-emph {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.contact-call-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 0.5px solid var(--hairline);
+}
+
+.contact-call-row:last-of-type {
+  border-bottom: none;
+}
+
+.contact-lead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1;
+}
+
+.contact-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--surface-subtle);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-call-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.contact-call-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.contact-call-num {
+  font-size: 13px;
+  color: var(--text-sub);
+  word-break: break-all;
+  margin-top: 1px;
+}
+
+/* Sync & Code Box */
+.code-box {
+  background: var(--surface-subtle);
+  border-radius: 14px;
+  padding: 13px 14px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-all;
+  color: var(--text);
+  max-height: 200px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+}
+
+.note-box {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--warn-bg);
+  color: var(--warn);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.note-box-soft {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--surface-subtle);
+  color: var(--text-sub);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.note-box-safe {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--safe-bg);
+  color: var(--safe);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+/* Frosted Glass Bottom Navigation (No active pill bg) */
+.bottom-nav {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.84);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 0.5px solid var(--hairline);
+  padding: 6px 6px calc(8px + var(--safe-bottom));
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  z-index: 40;
+}
+
+.nav-item {
+  min-height: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 500;
+  transition: color 0.14s ease, transform 0.12s ease;
+}
+
+.nav-item:active {
+  transform: scale(0.94);
+}
+
+.nav-item.active {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.nav-item.active-emergency {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--nav-h) + var(--safe-bottom) + 18px);
+  transform: translateX(-50%) translateY(16px);
+  background: rgba(29, 29, 31, 0.92);
+  color: #FFFFFF;
+  padding: 11px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  max-width: 88vw;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 80;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Modal Sheet with iOS Drag Handle */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(29, 29, 31, 0.36);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 90;
+  display: none;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 12px;
+}
+
+.modal-backdrop.open {
+  display: flex;
+}
+
+.modal-sheet {
+  width: 100%;
+  max-width: 456px;
+  background: var(--surface);
+  border-radius: 24px;
+  padding: 10px 20px calc(20px + var(--safe-bottom));
+  box-shadow: 0 12px 36px rgba(29, 29, 31, 0.16);
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.modal-handle {
+  width: 36px;
+  height: 4px;
+  border-radius: 999px;
+  background: #D8D4CE;
+  margin: 0 auto 14px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 24px 12px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.muted {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.mt-8 { margin-top: 8px; }
+.mt-12 { margin-top: 12px; }
+.mb-8 { margin-bottom: 8px; }
+.mb-12 { margin-bottom: 12px; }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <!-- iOS Large Title Header -->
+  <header class="topbar">
+    <div class="topbar-titles">
+      <div class="topbar-eyebrow" id="headerSub">好孕护航 · 离线陪伴</div>
+      <h1 class="topbar-large-title" id="headerTitle">你好，Fan</h1>
+    </div>
+    <button class="icon-btn" id="openSettingsBtn" aria-label="基本设置" title="修改称呼与预产期">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="3"></circle>
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+      </svg>
+    </button>
+  </header>
+
+  <main class="main">
+    <!-- ==================== PAGE 1: 今日护航 ==================== -->
+    <section id="page-home" class="page active">
+      <div class="card-hero" id="heroCard"></div>
+
+      <div class="quick-grid">
+        <button class="quick-btn" id="quickKickBtn">
+          <span class="quick-icon" style="background:var(--accent-tint);color:var(--accent);">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+          </span>
+          <span class="quick-label">快速记胎动</span>
+        </button>
+        <button class="quick-btn" id="quickEmergencyBtn">
+          <span class="quick-icon" style="background:var(--danger-bg);color:var(--danger);">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </span>
+          <span class="quick-label">安心应急卡</span>
+        </button>
+        <button class="quick-btn" id="quickWechatBtn">
+          <span class="quick-icon" style="background:var(--safe-bg);color:var(--safe);">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+          </span>
+          <span class="quick-label">发微信近况</span>
+        </button>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            下一项待完成产检
+          </div>
+          <span class="badge badge-accent" id="nextCheckupBadge">提醒</span>
+        </div>
+        <div id="nextCheckupContainer"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            今日小贴士与备忘
+          </div>
+          <span class="badge badge-muted" id="tipStageBadge">本阶段</span>
+        </div>
+        <div id="dailyTipText" style="font-size:14.5px;color:var(--text-sub);margin-bottom:14px;"></div>
+        <div class="field">
+          <label class="field-label" for="dailyMemoInput">随手记（下次问医生的问题 / 今日体感，自动保存）</label>
+          <textarea class="textarea" id="dailyMemoInput" placeholder="例如：问医生要不要补铁、记一下今天吃的维生素、或者最近睡眠情况..."></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: 产检时间线 ==================== -->
+    <section id="page-checkups" class="page">
+      <div class="summary-strip">
+        <div>
+          <div style="font-weight:600;font-size:16px;color:var(--text);" id="checkupSummaryTitle">产检进度 0 / 8</div>
+          <div class="muted">填写预约日期与医嘱后自动保存</div>
+        </div>
+        <button class="btn btn-sm btn-primary" id="openAddCheckupBtn">+ 新增</button>
+      </div>
+      <div id="checkupList"></div>
+    </section>
+
+    <!-- ==================== PAGE 3: 实用工具箱 ==================== -->
+    <section id="page-tools" class="page">
+      <div class="pill-tabs" id="toolTabs">
+        <button class="pill-tab active" data-tool="diet">饮食红绿灯</button>
+        <button class="pill-tab" data-tool="bag">待产包</button>
+        <button class="pill-tab" data-tool="kick">数胎动</button>
+        <button class="pill-tab" data-tool="health">健康记录</button>
+        <button class="pill-tab" data-tool="contraction">宫缩计时</button>
+      </div>
+
+      <!-- Tool 1: 饮食红绿灯 -->
+      <div id="tool-diet" class="tool-panel active">
+        <div class="card">
+          <div class="field">
+            <input type="search" class="input" id="dietSearch" placeholder="搜食材，如：咖啡、三文鱼、螃蟹、奶茶、叶酸...">
+          </div>
+          <div class="filter-row" id="dietLevelFilters">
+            <button class="chip active" data-level="all">全部</button>
+            <button class="chip" data-level="green">放心吃</button>
+            <button class="chip" data-level="amber">适量吃</button>
+            <button class="chip" data-level="red">严格忌口</button>
+          </div>
+          <div class="filter-row" id="dietCatFilters">
+            <button class="chip active" data-cat="all">全部分类</button>
+            <button class="chip" data-cat="海鲜肉蛋">海鲜肉蛋</button>
+            <button class="chip" data-cat="蔬菜水果">蔬菜水果</button>
+            <button class="chip" data-cat="饮品茶咖">饮品茶咖</button>
+            <button class="chip" data-cat="生食调味">生食调味</button>
+            <button class="chip" data-cat="补剂营养">补剂营养</button>
+          </div>
+          <div id="dietCountText" class="muted mb-8"></div>
+          <div id="dietList"></div>
+          <div class="note-box-soft mt-12">
+            提示：以上为孕期通用循证参考。若存在妊娠期糖尿病、甲减、食物过敏等情况，请以产科医生或临床营养师建议为准。
+          </div>
+        </div>
+      </div>
+
+      <!-- Tool 2: 待产包与筹备清单 -->
+      <div id="tool-bag" class="tool-panel">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">待产包与筹备进度</div>
+            <span class="badge badge-accent" id="bagProgressBadge">0 / 0</span>
+          </div>
+          <div class="progress-track" style="margin-bottom:14px;">
+            <div class="progress-fill" id="bagProgressFill" style="width:0%;"></div>
+          </div>
+          <div class="filter-row" id="bagCatTabs"></div>
+          <div style="display:flex;gap:8px;margin-top:10px;">
+            <input type="text" class="input" id="bagNewItemInput" placeholder="添加自定义物品到当前分类...">
+            <button class="btn btn-sm btn-primary" id="bagAddItemBtn" style="flex-shrink:0;">添加</button>
+          </div>
+        </div>
+        <div class="card" id="bagListCard"></div>
+      </div>
+
+      <!-- Tool 3: 温柔数胎动 -->
+      <div id="tool-kick" class="tool-panel">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">1 小时数胎动计时器</div>
+            <span class="badge badge-muted" id="kickStateBadge">待开始</span>
+          </div>
+          <div class="timer-display">
+            <div class="timer-clock" id="kickClock">60:00</div>
+            <div class="timer-sub" id="kickSubText">建议孕 28 周起规律记录；1 小时有效胎动 ≥ 3 次通常为良好</div>
+          </div>
+          <div class="kick-stats">
+            <div class="stat-box">
+              <div class="stat-num" id="kickValidCount">0</div>
+              <div class="stat-lbl">有效胎动（次）</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num" id="kickRawCount">0</div>
+              <div class="stat-lbl">总触碰记录</div>
+            </div>
+          </div>
+          <button class="kick-tap-btn" id="kickTapBtn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span id="kickTapLabel">开始计时并记 1 次胎动</span>
+          </button>
+          <div id="kickMergeHint" class="note-box-soft mb-8" style="display:none;"></div>
+          <label class="switch-row" for="kickMergeToggle">
+            <span><strong>防误触合并</strong>：5 分钟内连续动作归为 1 次有效胎动</span>
+            <span class="ios-switch">
+              <input type="checkbox" id="kickMergeToggle" checked>
+              <span class="ios-slider"></span>
+            </span>
+          </label>
+          <div class="btn-row">
+            <button class="btn btn-sm btn-outline" id="kickUndoBtn">撤销上次</button>
+            <button class="btn btn-sm btn-soft" id="kickPauseBtn">暂停</button>
+            <button class="btn btn-sm btn-primary" id="kickSaveBtn">结束并保存</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">胎动历史记录</div>
+            <span class="muted" id="kickHistoryCount">0 条</span>
+          </div>
+          <div id="kickHistoryList"></div>
+        </div>
+      </div>
+
+      <!-- Tool 4: 简易健康记录 -->
+      <div id="tool-health" class="tool-panel">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">新增健康记录</div>
+            <span class="muted">可只填其中几项</span>
+          </div>
+          <div class="form-grid-2 mb-8">
+            <div class="field">
+              <label class="field-label" for="hlDate">日期</label>
+              <input type="date" class="input" id="hlDate">
+            </div>
+            <div class="field">
+              <label class="field-label" for="hlWeight">体重 (kg)</label>
+              <input type="number" step="0.1" min="30" max="150" class="input" id="hlWeight" placeholder="如 54.5">
+            </div>
+          </div>
+          <div class="form-grid-2 mb-8">
+            <div class="field">
+              <label class="field-label" for="hlSys">收缩压 / 高压 (mmHg)</label>
+              <input type="number" min="60" max="220" class="input" id="hlSys" placeholder="如 112">
+            </div>
+            <div class="field">
+              <label class="field-label" for="hlDia">舒张压 / 低压 (mmHg)</label>
+              <input type="number" min="40" max="140" class="input" id="hlDia" placeholder="如 72">
+            </div>
+          </div>
+          <div class="form-grid-2 mb-8">
+            <div class="field">
+              <label class="field-label" for="hlGlucose">血糖 (mmol/L)</label>
+              <input type="number" step="0.1" min="2" max="25" class="input" id="hlGlucose" placeholder="如 4.8">
+            </div>
+            <div class="field">
+              <label class="field-label" for="hlGlucoseType">血糖时段</label>
+              <select class="select" id="hlGlucoseType">
+                <option value="空腹">空腹</option>
+                <option value="餐后1小时">餐后 1 小时</option>
+                <option value="餐后2小时">餐后 2 小时</option>
+                <option value="随机">随机</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label class="field-label" for="hlNote">备注（选填）</label>
+            <input type="text" class="input" id="hlNote" placeholder="如：产检门诊测量 / 早晨空腹">
+          </div>
+          <button class="btn btn-primary btn-block mt-8" id="hlSaveBtn">保存这条记录</button>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">健康记录列表</div>
+            <span class="badge badge-accent" id="hlDeltaBadge" style="display:none;"></span>
+          </div>
+          <div id="hlHistoryList"></div>
+        </div>
+      </div>
+
+      <!-- Tool 5: 临产宫缩计时器 -->
+      <div id="tool-contraction" class="tool-panel">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">临产宫缩计时器</div>
+            <span class="badge badge-muted" id="conStateBadge">未计时</span>
+          </div>
+          <div class="timer-display" id="conTimerBox">
+            <div class="timer-clock" id="conClock">00:00</div>
+            <div class="timer-sub" id="conSubText">肚皮发紧疼痛开始时点“开始宫缩”，缓解时点“结束宫缩”</div>
+          </div>
+          <button class="kick-tap-btn" id="conToggleBtn">
+            开始宫缩
+          </button>
+          <div class="kick-stats" id="conSummaryBox">
+            <div class="stat-box">
+              <div class="stat-num" id="conAvgDur">--</div>
+              <div class="stat-lbl">近几次平均持续</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num" id="conAvgInt">--</div>
+              <div class="stat-lbl">近几次平均间隔</div>
+            </div>
+          </div>
+          <div class="note-box">
+            <strong>入院参考（5-1-1 法则）：</strong>初产妇若宫缩间隔约 <strong>5 分钟</strong>、每次持续约 <strong>1 分钟</strong>、规律持续 <strong>1 小时</strong>以上，建议联系医院准备入院。如遇破水、出血或经产妇规律宫缩，请更早前往医院。
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <div class="card-title">宫缩记录</div>
+            <button class="btn btn-sm btn-outline" id="conClearBtn">清空记录</button>
+          </div>
+          <div id="conHistoryList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: 安心应急卡 ==================== -->
+    <section id="page-emergency" class="page">
+      <div class="card">
+        <div class="card-header" style="margin-bottom:6px;">
+          <div class="card-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--danger)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            出现以下信号，请立即去产科急诊
+          </div>
+        </div>
+        <div class="signal-row">
+          <div class="signal-num">1</div>
+          <div>
+            <div class="signal-name">阴道流血</div>
+            <div class="signal-desc">任何孕周出现鲜红或暗红色出血（多于少量褐色分泌物，或伴随腹痛）。</div>
+          </div>
+        </div>
+        <div class="signal-row">
+          <div class="signal-num">2</div>
+          <div>
+            <div class="signal-name">疑似破水</div>
+            <div class="signal-desc">阴道流出清亮温热液体、不受控制像漏尿。<span class="signal-emph">请立即平躺、垫高臀部、减少走动、不要洗澡</span>，尽快平卧送医或呼叫 120。</div>
+          </div>
+        </div>
+        <div class="signal-row">
+          <div class="signal-num">3</div>
+          <div>
+            <div class="signal-name">规律或持续腹痛</div>
+            <div class="signal-desc">下腹阵发性发紧疼痛且间隔越来越短，或持续剧烈腹痛、腰背痛。</div>
+          </div>
+        </div>
+        <div class="signal-row">
+          <div class="signal-num">4</div>
+          <div>
+            <div class="signal-name">胎动骤减或异常躁动</div>
+            <div class="signal-desc">孕中晚期胎动较平时减少一半以上、2 小时不足 10 次，或突然剧烈躁动后明显变静。</div>
+          </div>
+        </div>
+        <div class="signal-row">
+          <div class="signal-num">5</div>
+          <div>
+            <div class="signal-name">剧烈头痛、视物模糊或严重水肿</div>
+            <div class="signal-desc">伴头晕眼花、上腹痛、或血压 ≥ 140/90 mmHg，需警惕子痫前期。</div>
+          </div>
+        </div>
+        <div class="signal-row">
+          <div class="signal-num">6</div>
+          <div>
+            <div class="signal-name">持续高热或明显呼吸困难</div>
+            <div class="signal-desc">体温 ≥ 38.5℃ 持续不退、寒战、胸闷气短或心慌不适。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">一键呼叫与建档信息</div>
+          <button class="btn btn-sm btn-outline" id="toggleEditEmergencyBtn">编辑信息</button>
+        </div>
+        <div id="emergencyQuickCalls"></div>
+        <div id="emergencyEditForm" style="display:none;margin-top:14px;padding-top:14px;border-top:0.5px solid var(--hairline);">
+          <div class="field">
+            <label class="field-label" for="emHospitalName">建档医院名称</label>
+            <input type="text" class="input" id="emHospitalName" placeholder="如：XX 市妇幼保健院">
+          </div>
+          <div class="field">
+            <label class="field-label" for="emHospitalAddr">医院地址（急诊入口）</label>
+            <input type="text" class="input" id="emHospitalAddr" placeholder="如：XX 区 XX 路 XX 号产科急诊楼">
+          </div>
+          <div class="field">
+            <label class="field-label" for="emHospitalPhone">产科急诊 / 产房电话</label>
+            <input type="tel" class="input" id="emHospitalPhone" placeholder="输入区号和号码，方便一键拨打">
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label class="field-label" for="emHusbandName">第一联系人称呼</label>
+              <input type="text" class="input" id="emHusbandName" placeholder="姐夫 / 老公">
+            </div>
+            <div class="field">
+              <label class="field-label" for="emHusbandPhone">第一联系人电话</label>
+              <input type="tel" class="input" id="emHusbandPhone" placeholder="手机号">
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="field">
+              <label class="field-label" for="emFamilyName">其他家人称呼</label>
+              <input type="text" class="input" id="emFamilyName" placeholder="妈妈 / 妹妹">
+            </div>
+            <div class="field">
+              <label class="field-label" for="emFamilyPhone">其他家人电话</label>
+              <input type="tel" class="input" id="emFamilyPhone" placeholder="手机号">
+            </div>
+          </div>
+          <div class="field">
+            <label class="field-label" for="emMedicalNote">血型 / 过敏史 / 重要备注（选填）</label>
+            <input type="text" class="input" id="emMedicalNote" placeholder="如：O 型 Rh 阳性，无药物过敏">
+          </div>
+          <button class="btn btn-primary btn-block mt-8" id="emSaveBtn">保存应急联系卡</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 5: 备份与同步 ==================== -->
+    <section id="page-backup" class="page">
+      <div class="card">
+        <div class="note-box-safe">
+          <strong>数据保存在本机，断网也不丢：</strong>所有产检、胎动、待产包和联系人都自动存在手机本地，不上传任何服务器。换手机或同步给姐夫时，使用下方的「同步口令」即可 100% 无损恢复。
+        </div>
+      </div>
+
+      <!-- 1. 一键复制微信状态摘要 -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            一键发微信近况摘要
+          </div>
+          <span class="badge badge-safe">给姐夫看</span>
+        </div>
+        <div class="code-box" id="wechatSummaryPreview"></div>
+        <button class="btn btn-primary btn-block" id="copyWechatSummaryBtn">一键复制微信状态摘要</button>
+      </div>
+
+      <!-- 2. 同步口令 -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            同步口令（推荐 · 换机/苹果通用）
+          </div>
+          <span class="badge badge-accent">防丢失</span>
+        </div>
+        <p class="muted mb-8" style="margin-top:0;">把全部记录打包成一串口令。发到微信收藏可永久防丢失，发给姐夫在手机浏览器粘贴即可同步全部进度。</p>
+        <div class="btn-row mb-12">
+          <button class="btn btn-primary" id="genSyncCodeBtn">生成并复制同步口令</button>
+        </div>
+        <div id="generatedCodeWrap" style="display:none;">
+          <div class="code-box" id="generatedSyncCode" style="max-height:110px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;"></div>
+        </div>
+        <div class="field mt-12">
+          <label class="field-label" for="importSyncCodeInput">导入同步口令（把口令粘贴到下方）</label>
+          <textarea class="textarea" id="importSyncCodeInput" placeholder="粘贴以 HYHH1: 开头的同步口令..." style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;"></textarea>
+        </div>
+        <button class="btn btn-outline btn-block mt-8" id="importSyncCodeBtn">校验并还原口令数据</button>
+      </div>
+
+      <!-- 3. JSON 文件导入导出 -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            JSON 备份文件
+          </div>
+          <span class="badge badge-muted">本地归档</span>
+        </div>
+        <p class="muted mb-12" style="margin-top:0;">支持导出为 `.json` 文件长期留存。若部分安卓环境限制文件下载，请直接使用上方「同步口令」，效果完全一致。</p>
+        <div class="btn-row">
+          <button class="btn btn-soft" id="exportJsonBtn">导出 .json 备份</button>
+          <button class="btn btn-outline" id="importJsonTriggerBtn">导入 .json 恢复</button>
+          <input type="file" id="importJsonFile" accept=".json,application/json,text/plain" style="display:none;">
+        </div>
+      </div>
+
+      <!-- 4. 基本信息快速入口 -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">孕期基本设置</div>
+          <button class="btn btn-sm btn-outline" id="openSettingsFromBackupBtn">修改设置</button>
+        </div>
+        <div class="muted" id="backupProfileSummary"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Frosted Glass Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="主导航">
+    <button class="nav-item active" data-page="home">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"/></svg>
+      <span>今日</span>
+    </button>
+    <button class="nav-item" data-page="checkups">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M9 16l2 2 4-4"/></svg>
+      <span>产检</span>
+    </button>
+    <button class="nav-item" data-page="tools">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/></svg>
+      <span>工具</span>
+    </button>
+    <button class="nav-item" data-page="emergency">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <span>应急</span>
+    </button>
+    <button class="nav-item" data-page="backup">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+      <span>备份</span>
+    </button>
+  </nav>
+</div>
+
+<!-- Settings Modal -->
+<div class="modal-backdrop" id="settingsModal">
+  <div class="modal-sheet">
+    <div class="modal-handle" aria-hidden="true"></div>
+    <div class="card-header">
+      <div class="card-title">修改称呼与预产期</div>
+      <button class="icon-btn" id="closeSettingsBtn" aria-label="关闭">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="field">
+      <label class="field-label" for="setNameInput">称呼</label>
+      <input type="text" class="input" id="setNameInput" maxlength="20" placeholder="Fan">
+    </div>
+    <div class="field">
+      <label class="field-label" for="setEddInput">预产期（可按 B 超核对结果随时调整）</label>
+      <input type="date" class="input" id="setEddInput">
+    </div>
+    <div class="note-box-soft mb-12" id="setEddPreview"></div>
+    <button class="btn btn-primary btn-block" id="saveSettingsBtn">保存设置</button>
+  </div>
+</div>
+
+<!-- Add Custom Checkup Modal -->
+<div class="modal-backdrop" id="addCheckupModal">
+  <div class="modal-sheet">
+    <div class="modal-handle" aria-hidden="true"></div>
+    <div class="card-header">
+      <div class="card-title">新增产检 / 复查提醒</div>
+      <button class="icon-btn" id="closeAddCheckupBtn" aria-label="关闭">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="field">
+      <label class="field-label" for="newCkTitle">项目名称</label>
+      <input type="text" class="input" id="newCkTitle" placeholder="例如：甲功复查 / 补做心脏彩超">
+    </div>
+    <div class="form-grid-2">
+      <div class="field">
+        <label class="field-label" for="newCkWeek">建议孕周</label>
+        <input type="text" class="input" id="newCkWeek" placeholder="如 18 周">
+      </div>
+      <div class="field">
+        <label class="field-label" for="newCkDate">预约日期（选填）</label>
+        <input type="date" class="input" id="newCkDate">
+      </div>
+    </div>
+    <div class="field">
+      <label class="field-label" for="newCkNote">医生叮嘱 / 备注</label>
+      <textarea class="textarea" id="newCkNote" placeholder="例如：早晨空腹抽血，带好上次化验单"></textarea>
+    </div>
+    <button class="btn btn-primary btn-block mt-8" id="saveNewCheckupBtn">添加到产检时间线</button>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  const STORAGE_KEY = 'haoyun_huhang_fan_v1';
+  const SYNC_PREFIX = 'HYHH1:';
+
+  /* -------------------- Built-in Static Data -------------------- */
+  const FRUIT_BY_WEEK = {
+    4:  { icon: '🌱', name: '小罂粟籽', size: '约 2 毫米', desc: '小生命刚刚安家落户，记得每天规律补充叶酸。' },
+    5:  { icon: '🫘', name: '小芝麻粒', size: '约 3 毫米', desc: '胎芽开始发育，保持清淡饮食和充足休息。' },
+    6:  { icon: '🫛', name: '小扁豆', size: '约 6 毫米', desc: '小小心跳开始搏动，早孕反应可能陆续出现。' },
+    7:  { icon: '🫐', name: '小蓝莓', size: '约 1.2 厘米', desc: '小手小脚萌芽中，少食多餐有助于缓解反胃。' },
+    8:  { icon: '🍇', name: '覆盆子', size: '约 1.6 厘米', desc: '轮廓日渐清晰，记得留意医院建档时间。' },
+    9:  { icon: '🍒', name: '小樱桃', size: '约 2.3 厘米', desc: '进入胎儿阶段，注意防感冒、不随意用药。' },
+    10: { icon: '🍊', name: '小金橘', size: '约 3.1 厘米', desc: '重要器官基本成型，准备建档与预约 NT 检查。' },
+    11: { icon: '🫒', name: '无花果', size: '约 4.1 厘米', desc: 'NT 检查时间窗开启（11–13+6 周），别错过预约。' },
+    12: { icon: '🍋', name: '小青柠', size: '约 5.4 厘米', desc: '即将平稳跨过孕早期，早孕不适通常会逐渐减轻。' },
+    13: { icon: '🍋', name: '小柠檬', size: '约 7.4 厘米', desc: '步入孕中期，胃口慢慢变好，注意均衡营养。' },
+    14: { icon: '🍊', name: '小甜橙', size: '约 8.7 厘米', desc: '宝宝开始做小小吞咽和伸展动作，妈妈精神状态更稳。' },
+    15: { icon: '🍎', name: '小苹果', size: '约 10.1 厘米', desc: '可以安排唐筛或无创 DNA，日常保持温和散步。' },
+    16: { icon: '🥑', name: '牛油果', size: '约 11.6 厘米', desc: '骨骼继续硬化，注意日常钙质和维生素 D 摄入。' },
+    17: { icon: '🍐', name: '香梨', size: '约 13 厘米', desc: '听觉神经开始发育，平时可以轻声说说话。' },
+    18: { icon: '🫑', name: '甜椒', size: '约 14.2 厘米', desc: '记得提前预约 20–24 周的大排畸 B 超，热门医院号源较紧。' },
+    19: { icon: '🥭', name: '小芒果', size: '约 15.3 厘米', desc: '部分孕妈开始感觉到像“冒泡/蝴蝶扇翅”的初次胎动。' },
+    20: { icon: '🍌', name: '香蕉', size: '约 16.4 厘米', desc: '孕程过半啦！系统大排畸窗口开启，带好零食去检查。' },
+    21: { icon: '🥕', name: '胡萝卜', size: '约 26.7 厘米(全长)', desc: '胎动越来越清晰，注意控制甜食与精制碳水。' },
+    22: { icon: '🥥', name: '小椰子', size: '约 27.8 厘米', desc: '眉毛和眼睑逐渐清晰，睡眠开始可以习惯左侧卧或舒适侧卧。' },
+    23: { icon: '🥭', name: '大芒果', size: '约 28.9 厘米', desc: '宝宝能听到妈妈的心跳和声音，留意下肢是否轻度水肿。' },
+    24: { icon: '🌽', name: '嫩玉米', size: '约 30 厘米', desc: '糖耐量（OGTT）窗口开启（24–28 周），检查前记得空腹。' },
+    25: { icon: '🥬', name: '小白菜花', size: '约 34.6 厘米', desc: '皮下脂肪开始累积，每天保证优质蛋白与蔬果搭配。' },
+    26: { icon: '🧅', name: '紫洋葱', size: '约 35.6 厘米', desc: '宝宝有自己的睡眠清醒节律，可逐步开始备待产包。' },
+    27: { icon: '🥦', name: '西兰花', size: '约 36.6 厘米', desc: '孕中期最后一周，留意夜间小腿抽筋，保证钙摄入。' },
+    28: { icon: '🍆', name: '大茄子', size: '约 37.6 厘米', desc: '正式进入孕晚期！建议每天开始规律数胎动，产检改为每两周一次。' },
+    29: { icon: '🎃', name: '奶油南瓜', size: '约 38.6 厘米', desc: '宝宝大脑发育加速，保证充足睡眠，别太劳累。' },
+    30: { icon: '🥬', name: '大卷心菜', size: '约 39.9 厘米', desc: '小排畸与生长评估窗口（30–32 周），查看胎位与羊水情况。' },
+    31: { icon: '🥥', name: '大椰子', size: '约 41.1 厘米', desc: '子宫顶胃可能容易反酸，建议少食多餐、饭后散步。' },
+    32: { icon: '🍍', name: '小菠萝', size: '约 42.4 厘米', desc: '多数宝宝开始转为头位，核对入院证件和待产包清单。' },
+    33: { icon: '🍍', name: '大菠萝', size: '约 43.7 厘米', desc: '假性宫缩可能偶尔出现（无痛、不规律），注意多休息观察。' },
+    34: { icon: '🍈', name: '哈密瓜', size: '约 45 厘米', desc: '肺部发育日趋成熟，提前确认去医院的路线和陪产分工。' },
+    35: { icon: '🍈', name: '蜜瓜', size: '约 46.2 厘米', desc: 'GBS 筛查窗口（35–37 周），把待产包整理装袋放在顺手处。' },
+    36: { icon: '🥬', name: '长生菜', size: '约 47.4 厘米', desc: '每周产检即将开始，准备好医保卡和全部产检化验单。' },
+    37: { icon: '🍉', name: '小甜瓜', size: '约 48.6 厘米', desc: '足月啦！宝宝随时可能发动，每周按时做胎心监护。' },
+    38: { icon: '🎃', name: '小冬瓜', size: '约 49.8 厘米', desc: '留意见红、破水、规律宫缩三大临产信号，保持心态放松。' },
+    39: { icon: '🍉', name: '圆西瓜', size: '约 50.7 厘米', desc: '随时迎接见面，每天继续关注胎动变化，手机保持有电。' },
+    40: { icon: '🍉', name: '大西瓜', size: '约 51.2 厘米', desc: '抵达预产期！听从产科医生评估，静候宝宝平安报到。' }
+  };
+
+  const DEFAULT_CHECKUPS = [
+    {
+      id: 'ck_register',
+      title: '医院建档（建小卡 / 建大卡）',
+      weekRange: '孕 10–12 周',
+      minWeek: 10, maxWeek: 12,
+      brief: '社区办理母子健康手册，并选定分娩医院建立产检大卡。',
+      tips: [
+        '提前电话或公众号确认目标医院建档名额和所需材料。',
+        '通常需携带：双方身份证、结婚证、户口本/居住证、早孕 B 超单（见胎心胎芽）。',
+        '建档当天常合并基础抽血检查，建议穿宽松易抽血的衣物并确认是否需空腹。'
+      ],
+      done: false, date: '', note: ''
+    },
+    {
+      id: 'ck_nt',
+      title: 'NT 检查与早孕全面抽血',
+      weekRange: '孕 11–13+6 周',
+      minWeek: 11, maxWeek: 13,
+      brief: '测量胎儿颈项透明层厚度，联合血尿常规、甲功、传染病、心电图筛查。',
+      tips: [
+        'NT 检查有严格时间窗（11 周至 13 周+6 天），错过无法补做，务必提前预约。',
+        'NT B 超本身不需要憋尿，但如果当天同时抽血查肝功/血糖，早上需空腹，带点面包牛奶抽完血再吃。',
+        '如宝宝姿势不配合，可稍微走动或吃点小点心再复扫。'
+      ],
+      done: false, date: '', note: ''
+    },
+    {
+      id: 'ck_nipt',
+      title: '唐筛 或 无创 DNA（NIPT）',
+      weekRange: '孕 15–20 周',
+      minWeek: 15, maxWeek: 20,
+      brief: '排查 21-三体等常见染色体异常风险（按医生建议选择方案）。',
+      tips: [
+        '中期唐筛通常在 15–20 周进行；无创 DNA（NIPT）一般 12–22+6 周均可，常见在 16 周前后完成。',
+        '抽血查无创 DNA 通常不需要空腹，但建议清淡饮食、避免过于油腻。',
+        '务必带好 NT 报告单以便医生核对孕周。'
+      ],
+      done: false, date: '', note: ''
+    },
+    {
+      id: 'ck_anatomy',
+      title: '系统大排畸 B 超（三维/四维）',
+      weekRange: '孕 20–24 周',
+      minWeek: 20, maxWeek: 24,
+      brief: '全面系统检查胎儿头部、心脏、脊柱、四肢及脏器结构发育。',
+      tips: [
+        '非常关键且热门，强烈建议在 16–18 周时就提前预约好号源！',
+        '不需要空腹，也不需要憋尿，穿分体上下装更方便露出腹部。',
+        '随身带巧克力、小零食和温水；若宝宝趴着遮挡部位，医生会让走动吃点东西再复查。'
+      ],
+      done: false, date: '', note: ''
+    },
+    {
+      id: 'ck_ogtt',
+      title: 'OGTT 糖耐量试验',
+      weekRange: '孕 24–28 周',
+      minWeek: 24, maxWeek: 28,
+      brief: '妊娠期糖尿病筛查（75g 葡萄糖，测空腹、服糖后 1h、2h 血糖）。',
+      tips: [
+        '检查前 3 天正常饮食，检查前一天晚 22:00 后禁食禁水（最多抿一小口白水），空腹满 8–12 小时。',
+        '喝糖水需在 5 分钟内喝完，从第一口开始计时，满 1 小时和 2 小时准时抽血。',
+        '带好吸管、纸巾、充电宝和小点心（抽完第三针立刻补充能量），期间静坐少走动。'
+      ],
+      done: false, date: '', note: ''
+    },
+    {
+      id: 'ck_minor',
+      title: '小排畸与胎儿生长评估',
+      weekRange: '孕 30–32 周',
+      minWeek: 30, maxWeek: 32,
+      brief: '复查胎儿生长发育曲线、胎位、羊水量、胎盘位置及晚发结构异常。',
+      tips: [
+        '不需要空腹或憋尿，主要评估宝宝大小是否与孕周相符，以及是否转为头位。',
+        '本次产检前后通常还会复查血常规、铁蛋白、尿常规等，留意是否出现孕晚期缺铁性贫血。'
+      ],
+      done: false, date: '', note: ''
+    },
+    {
+      id: 'ck_gbs',
+      title: 'GBS（B 族链球菌）筛查与孕晚评估',
+      weekRange: '孕 35–37 周',
+      minWeek: 35, maxWeek: 37,
+      brief: '阴道及直肠拭子检测 B 族链球菌，同时完善凝血、肝肾功等分娩前化验。',
+      tips: [
+        'GBS 筛查无痛很快，若为阳性不必紧张，只需临产时静脉使用预防性抗生素保护新生儿即可。',
+        '检查前 24 小时避免阴道冲洗或塞药；同时确认待产包和住院证件已备齐。'
+      ],
+      done: false, date: '', note: ''
+    },
+    {
+      id: 'ck_nst',
+      title: '足月每周产检与胎心监护（NST）',
+      weekRange: '孕 37–40 周',
+      minWeek: 37, maxWeek: 40,
+      brief: '每周 1 次产检，监测胎心曲线、胎动反应、羊水与分娩条件评估。',
+      tips: [
+        '胎心监护前一定要吃饱饭、不要空腹，选择宝宝平时较活跃的时段更容易一次通过。',
+        '提前去洗手间排空膀胱，带好胎监绑带（按医院要求）以及一点小甜点备用。',
+        '向医生了解出现什么情况需要立刻挂急诊入院。'
+      ],
+      done: false, date: '', note: ''
+    }
+  ];
+
+  const DIET_DATA = [
+    { name: '基围虾 / 明虾 / 河虾（全熟）', level: 'green', cat: '海鲜肉蛋', note: '优质高蛋白且低汞，富含钙质，彻底煮熟后放心吃。' },
+    { name: '熟三文鱼 / 鳕鱼 / 鲈鱼 / 带鱼', level: 'green', cat: '海鲜肉蛋', note: '低汞富 DHA 鱼类，每周吃 2–3 次（共约 200–300g）有助宝宝脑眼发育，务必全熟。' },
+    { name: '全熟鸡蛋 / 蒸蛋羹', level: 'green', cat: '海鲜肉蛋', note: '蛋黄蛋清彻底凝固，每天 1 个是优质的胆碱和蛋白质来源。' },
+    { name: '全熟瘦牛肉 / 瘦猪肉 / 鸡胸肉', level: 'green', cat: '海鲜肉蛋', note: '红肉富含血红素铁，预防孕期贫血，烹饪至中心无血水即可。' },
+    { name: '熟透螃蟹 / 大闸蟹', level: 'amber', cat: '海鲜肉蛋', note: '并非绝对禁忌，但性偏凉且易致敏/肠胃不适；确认不过敏、买鲜活现做并彻底蒸熟，每次 1 只适量即可，蟹胃蟹肠去除。' },
+    { name: '猪肝 / 鸡肝（动物肝脏）', level: 'amber', cat: '海鲜肉蛋', note: '补铁很好，但维生素 A 含量极高；建议每周最多 1 次、每次不超过 50g（约几片），避免过量。' },
+    { name: '刺身 / 生鱼片 / 生蚝 / 生腌海鲜', level: 'red', cat: '海鲜肉蛋', note: '存在寄生虫、副溶血弧菌和李斯特菌风险，整个孕期严格避免生食。' },
+    { name: '溏心蛋 / 温泉蛋 / 生鸡蛋拌饭', level: 'red', cat: '海鲜肉蛋', note: '未彻底加热的鸡蛋可能含沙门氏菌，容易引发急性肠胃炎，务必吃全熟蛋。' },
+    { name: '高汞深海大型鱼（鲨鱼/剑鱼/马鲛鱼/大眼金枪鱼）', level: 'red', cat: '海鲜肉蛋', note: '汞含量较高，可能影响胎儿神经发育，孕期应避开。' },
+    { name: '半熟牛排（五分/七分熟带血丝）', level: 'red', cat: '海鲜肉蛋', note: '存在弓形虫与致病菌感染风险，孕期点牛排请选择全熟。' },
+
+    { name: '西兰花 / 菠菜 / 油麦菜 / 羽衣甘蓝', level: 'green', cat: '蔬菜水果', note: '富含天然叶酸、膳食纤维与矿物质，流水洗净并炒熟或焯水食用。' },
+    { name: '蓝莓 / 草莓 / 苹果 / 猕猴桃 / 橙子', level: 'green', cat: '蔬菜水果', note: '升糖指数相对温和、富含维 C 和纤维，每天水果总量控制在 200–350g 为宜。' },
+    { name: '小番茄 / 黄瓜 / 牛油果', level: 'green', cat: '蔬菜水果', note: '洗净即可，低糖又富含钾和不饱和脂肪酸，加餐很合适。' },
+    { name: '西瓜 / 荔枝 / 榴莲 / 芒果 / 车厘子', level: 'amber', cat: '蔬菜水果', note: '含糖量较高，过量容易导致体重增长过快或血糖偏高；每次少量解馋，糖耐偏高者需严格控量。' },
+    { name: '山楂 / 山楂糕', level: 'amber', cat: '蔬菜水果', note: '少量吃 1–2 颗开胃一般无妨，但不要大量食用，且市售山楂制品含糖很高。' },
+    { name: '熟木瓜 / 菠萝', level: 'amber', cat: '蔬菜水果', note: '完全成熟的木瓜适量吃安全；未成熟的青木瓜含较多木瓜蛋白酶，建议避开。' },
+    { name: '未彻底洗净的现成生菜沙拉 / 芽菜', level: 'red', cat: '蔬菜水果', note: '生豆芽、预包装切果/沙拉易沾染李斯特菌或大肠杆菌，孕期尽量吃现洗现做或熟制蔬菜。' },
+
+    { name: '温白开水 / 淡柠檬水', level: 'green', cat: '饮品茶咖', note: '孕期最佳饮品，每天建议饮水 1500–1700ml，少量多次。' },
+    { name: '纯牛奶 / 巴氏杀菌酸奶 / 无糖豆浆', level: 'green', cat: '饮品茶咖', note: '孕期优质补钙与蛋白来源，每天建议奶制品 300–500ml，认准正规灭菌产品。' },
+    { name: '咖啡 / 拿铁 / 美式', level: 'amber', cat: '饮品茶咖', note: '并非完全不能喝，但全天咖啡因总量须 ≤ 200mg（约 1 小杯常规拿铁或淡美式），注意同时算入茶与巧克力中的咖啡因。' },
+    { name: '淡绿茶 / 淡红茶 / 轻乳茶', level: 'amber', cat: '饮品茶咖', note: '同样含咖啡因，且茶多酚会影响铁吸收，避免浓茶、避免随正餐同饮，每日控制总量。' },
+    { name: '奶茶 / 含糖果茶 / 鲜榨果汁', level: 'amber', cat: '饮品茶咖', note: '游离糖和植脂末/咖啡因高，极易升血糖，解馋请选低因/无茶底、不另外加糖、偶尔喝几口。' },
+    { name: '任何含酒精饮品（红酒/啤酒/米酒/醪糟/醉虾）', level: 'red', cat: '饮品茶咖', note: '孕期没有“安全酒精剂量”，酒精可直接穿过胎盘影响胎儿发育，严格滴酒不沾。' },
+    { name: '未经杀菌的生奶 / 现挤农家鲜奶', level: 'red', cat: '饮品茶咖', note: '可能携带布鲁氏菌与李斯特菌，务必只喝超市正规巴氏杀菌或超高温灭菌奶。' },
+
+    { name: '葱姜蒜 / 酱油 / 醋 / 植物油', level: 'green', cat: '生食调味', note: '正常家常烹饪调味完全安全，整体清淡少盐少油即可（食盐 ≤ 5g/天）。' },
+    { name: '辣椒 / 花椒 / 八角 / 桂皮（家常调味）', level: 'amber', cat: '生食调味', note: '正常做菜放一点调味不会导致流产，但吃太辣太咸易引发胃灼热、便秘或痔疮加重。' },
+    { name: '蜂蜜', level: 'amber', cat: '生食调味', note: '孕妈胃肠成熟，正规蜂蜜少量冲水润肠是安全的（注意控糖）；切记 1 岁以内新生儿禁止吃蜂蜜。' },
+    { name: '冰箱冷藏即食熟食 / 凉拌卤味 / 切片火腿', level: 'red', cat: '生食调味', note: '冰箱冷藏室是李斯特菌温床！凉拌菜、冷切肉、剩菜必须彻底加热至滚烫再吃，不直接冷食。' },
+    { name: '未经巴氏杀菌的软质奶酪（布里/蓝纹/菲达）', level: 'red', cat: '生食调味', note: '软奶酪水分高易滋生李斯特菌；如需吃奶酪请选标明“巴氏杀菌乳制作”的硬质/再制奶酪或彻底烤熟。' },
+
+    { name: '叶酸（400–800μg/天）', level: 'green', cat: '补剂营养', note: '孕早期重中之重，预防神经管缺陷，孕中晚期也可继续通过复合维或单独叶酸维持。' },
+    { name: '钙片（碳酸钙/柠檬酸钙）+ 维生素 D3', level: 'green', cat: '补剂营养', note: '孕中期起每日钙需求约 1000mg，饮食不足时按医生建议补充，搭配 VD3 吸收更好。' },
+    { name: 'DHA（藻油或低汞鱼油）', level: 'green', cat: '补剂营养', note: '若每周吃不到 2 次低汞海鱼，每日可补充约 200mg DHA，选正规品牌。' },
+    { name: '铁剂（多糖铁/琥珀酸亚铁等）', level: 'amber', cat: '补剂营养', note: '孕中晚期易出现生理性贫血，依据血常规和铁蛋白化验结果遵医嘱补充，搭维 C 助吸收、避开茶奶同服。' },
+    { name: '大剂量维生素 A / 鱼肝油过量', level: 'red', cat: '补剂营养', note: '过量视黄醇（维生素 A）有致畸风险，切勿同时叠加多种含高剂量维 A 的补剂。' },
+    { name: '人参 / 鹿茸 / 桂圆活血补品 / 偏方中药', level: 'red', cat: '补剂营养', note: '成分复杂且部分具活血或肝肾负担风险，任何中药、补品、保健品务必先咨询产科医生。' }
+  ];
+
+  const DEFAULT_BAG = [
+    { id: 'b_m1', cat: '产妇用品', text: '产褥垫（60×90cm，20 片左右，检查和产后防漏）', done: false },
+    { id: 'b_m2', cat: '产妇用品', text: '产妇安睡裤 / 计量型产妇卫生巾（L/XL 码）', done: false },
+    { id: 'b_m3', cat: '产妇用品', text: '刀纸（1–2 提，进产房/内检用）', done: false },
+    { id: 'b_m4', cat: '产妇用品', text: '一次性纯棉内裤（10–15 条，高腰不勒伤口）', done: false },
+    { id: 'b_m5', cat: '产妇用品', text: '前开扣月子服 / 哺乳睡衣（2 套，纯棉透汗）', done: false },
+    { id: 'b_m6', cat: '产妇用品', text: '无钢圈哺乳内衣（2–3 件）+ 防溢乳垫', done: false },
+    { id: 'b_m7', cat: '产妇用品', text: '软底防滑包跟月子鞋 + 2 双宽松棉袜', done: false },
+    { id: 'b_m8', cat: '产妇用品', text: '吸管保温杯（躺着也能喝温水，非常实用）', done: false },
+    { id: 'b_m9', cat: '产妇用品', text: '个人洗漱护肤品（软毛牙刷、润唇膏、保湿面霜、发圈）', done: false },
+    { id: 'b_m10', cat: '产妇用品', text: '羊脂膏（缓解哺乳初期乳头皲裂）+ 会阴冲洗器', done: false },
+    { id: 'b_m11', cat: '产妇用品', text: '出院穿的宽松外衣与平底鞋', done: false },
+
+    { id: 'b_b1', cat: '新生儿用品', text: 'NB 码纸尿裤（1 小包先带去医院，约 30–40 片）', done: false },
+    { id: 'b_b2', cat: '新生儿用品', text: '纯棉无骨和尚服 / 蝴蝶衣（52 码 3–4 套，提前洗晒）', done: false },
+    { id: 'b_b3', cat: '新生儿用品', text: '婴儿抱被 / 包巾（2 条，按出院季节选薄厚）', done: false },
+    { id: 'b_b4', cat: '新生儿用品', text: '干湿两用棉柔巾（2 包）+ 新生儿纯水湿巾 + 护臀膏', done: false },
+    { id: 'b_b5', cat: '新生儿用品', text: '纯棉纱布口水巾 / 小方巾（5–6 条）+ 新生儿大浴巾', done: false },
+    { id: 'b_b6', cat: '新生儿用品', text: '宽口径玻璃奶瓶（120–160ml，1–2 个）+ 奶瓶刷', done: false },
+    { id: 'b_b7', cat: '新生儿用品', text: '一段小罐配方奶粉（备用，防初期母乳不足）', done: false },
+    { id: 'b_b8', cat: '新生儿用品', text: '婴儿安全提篮 / 0 岁可用安全座椅（出院乘车必备）', done: false },
+
+    { id: 'b_d1', cat: '入院证件', text: '夫妻双方身份证原件 + 复印件各 2 份', done: false },
+    { id: 'b_d2', cat: '入院证件', text: '结婚证原件 + 复印件', done: false },
+    { id: 'b_d3', cat: '入院证件', text: '社保卡 / 已激活的医保电子凭证', done: false },
+    { id: 'b_d4', cat: '入院证件', text: '母子健康手册（小卡）+ 建档大卡与全部产检化验/B 超单', done: false },
+    { id: 'b_d5', cat: '入院证件', text: '银行卡、少量现金、手机与 2 米长充电线 + 充电宝', done: false },
+
+    { id: 'b_p1', cat: '月子与生育医保筹备', text: '确认生育保险连续参保状态、生育医疗结算与津贴申领流程', done: false },
+    { id: 'b_p2', cat: '月子与生育医保筹备', text: '敲定月子照护方案（月子中心 / 月嫂提前 4–5 个月预订 / 家人分工）', done: false },
+    { id: 'b_p3', cat: '月子与生育医保筹备', text: '提前想好宝宝大名方向（医院办理《出生医学证明》通常需填正式姓名）', done: false },
+    { id: 'b_p4', cat: '月子与生育医保筹备', text: '了解本地新生儿医保参保与落户线上办理渠道（出生 90 天内办妥）', done: false },
+    { id: 'b_p5', cat: '月子与生育医保筹备', text: '孕 32 周前布置好婴儿床、尿布台与家中洗护收纳区', done: false }
+  ];
+
+  const BAG_CATEGORIES = ['产妇用品', '新生儿用品', '入院证件', '月子与生育医保筹备'];
+
+  /* -------------------- SF Symbols-Style Linear SVG Helpers -------------------- */
+  const SVG_ICONS = {
+    hospital: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/><path d="M12 7v6"/><path d="M9 10h6"/></svg>',
+    phone: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>',
+    heart: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
+    users: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+    close: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+    chevronDown: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>',
+    chevronUp: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>'
+  };
+
+  /* -------------------- State & Persistence -------------------- */
+  function createDefaultState() {
+    return {
+      version: 1,
+      profile: {
+        name: 'Fan',
+        edd: '2027-07-01',
+        dailyMemo: ''
+      },
+      checkups: DEFAULT_CHECKUPS.map(c => Object.assign({}, c, { tips: c.tips.slice() })),
+      bag: DEFAULT_BAG.map(b => Object.assign({}, b)),
+      kicks: [],
+      kickActive: null,
+      health: [],
+      contractions: [],
+      contractionActive: null,
+      emergency: {
+        hospitalName: '',
+        hospitalAddr: '',
+        hospitalPhone: '',
+        husbandName: '姐夫 / 老公',
+        husbandPhone: '',
+        familyName: '家人备用',
+        familyPhone: '',
+        medicalNote: ''
+      }
+    };
+  }
+
+  let state = loadState();
+  let currentPage = 'home';
+  let currentTool = 'diet';
+  let currentBagCat = BAG_CATEGORIES[0];
+  let dietFilterLevel = 'all';
+  let dietFilterCat = 'all';
+  let lastKickTapMs = 0;
+
+  function loadState() {
+    const def = createDefaultState();
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return def;
+      const parsed = JSON.parse(raw);
+      return mergeWithDefault(parsed);
+    } catch (e) {
+      return def;
+    }
+  }
+
+  function mergeWithDefault(parsed) {
+    const def = createDefaultState();
+    if (!parsed || typeof parsed !== 'object') return def;
+    const merged = Object.assign({}, def, parsed);
+    merged.profile = Object.assign({}, def.profile, parsed.profile || {});
+    if (!merged.profile.name) merged.profile.name = 'Fan';
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(merged.profile.edd || '')) merged.profile.edd = '2027-07-01';
+    merged.emergency = Object.assign({}, def.emergency, parsed.emergency || {});
+    if (!Array.isArray(merged.checkups) || merged.checkups.length === 0) merged.checkups = def.checkups;
+    if (!Array.isArray(merged.bag) || merged.bag.length === 0) merged.bag = def.bag;
+    if (!Array.isArray(merged.kicks)) merged.kicks = [];
+    if (!Array.isArray(merged.health)) merged.health = [];
+    if (!Array.isArray(merged.contractions)) merged.contractions = [];
+    return merged;
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {
+      showToast('本地存储空间受限，建议复制同步口令备份');
+    }
+  }
+
+  /* -------------------- Date & Pregnancy Math -------------------- */
+  function parseLocalDate(yyyyMmDd) {
+    const parts = (yyyyMmDd || '2027-07-01').split('-').map(Number);
+    return new Date(parts[0], (parts[1] || 1) - 1, parts[2] || 1, 0, 0, 0, 0);
+  }
+
+  function todayMidnight() {
+    const now = new Date();
+    return new Date(now.getFullYear(), now.getMonth(), now.getDate(), 0, 0, 0, 0);
+  }
+
+  function formatDateYMD(dateObj) {
+    const y = dateObj.getFullYear();
+    const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+    const d = String(dateObj.getDate()).padStart(2, '0');
+    return y + '-' + m + '-' + d;
+  }
+
+  function formatTodayCN() {
+    const now = new Date();
+    const weekdays = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+    return (now.getMonth() + 1) + '月' + now.getDate() + '日 ' + weekdays[now.getDay()];
+  }
+
+  function formatTimeHM(ts) {
+    const d = new Date(ts);
+    return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
+  }
+
+  function formatDateTimeShort(ts) {
+    const d = new Date(ts);
+    return (d.getMonth() + 1) + '月' + d.getDate() + '日 ' + formatTimeHM(ts);
+  }
+
+  function getPregnancyInfo(eddStr) {
+    const edd = parseLocalDate(eddStr || state.profile.edd);
+    const today = todayMidnight();
+    const msPerDay = 86400000;
+    const daysRemaining = Math.round((edd.getTime() - today.getTime()) / msPerDay);
+    const daysElapsed = 280 - daysRemaining;
+    const lmp = new Date(edd.getTime() - 280 * msPerDay);
+    const weeks = Math.floor(Math.max(0, daysElapsed) / 7);
+    const days = Math.max(0, daysElapsed) % 7;
+    const progressPct = Math.min(100, Math.max(0, (daysElapsed / 280) * 100));
+
+    let stage = '孕早期';
+    if (weeks >= 28) stage = '孕晚期';
+    else if (weeks >= 13) stage = '孕中期';
+    if (daysElapsed < 0) stage = '待开启';
+
+    const clampedWeek = Math.min(40, Math.max(4, weeks));
+    const fruit = FRUIT_BY_WEEK[clampedWeek] || FRUIT_BY_WEEK[12];
+
+    return { edd, lmp, daysRemaining, daysElapsed, weeks, days, progressPct, stage, fruit };
+  }
+
+  function getStageTip(info) {
+    if (info.daysElapsed < 0) {
+      return '预产期尚未进入孕程计算区间，可在右上角设置中随时调整预产期。';
+    }
+    if (info.weeks < 13) {
+      return '孕早期以平稳度过为主：坚持每日补充叶酸，少食多餐缓解胃部不适，重点关注建档与 11–13+6 周 NT 检查预约。';
+    }
+    if (info.weeks < 20) {
+      return '进入相对舒适的孕中期：可按需安排唐筛或无创 DNA，并提前预约 20–24 周大排畸 B 超；日常保证蛋白质与钙摄入，饭后温和散步。';
+    }
+    if (info.weeks < 28) {
+      return '宝宝进入快速生长期：重点留意大排畸和 24–28 周糖耐量（OGTT）检查，主食适当粗细搭配，水果适量不贪甜，开始感受清晰胎动。';
+    }
+    if (info.weeks < 37) {
+      return '孕晚期注意劳逸结合：建议每天固定时段规律数胎动，按时复查生长评估与 GBS 筛查，趁体力还不错把待产包和入院证件整理到位。';
+    }
+    return '已进入足月阶段：每周按时做胎心监护，待产包与证件放在顺手位置，熟悉“破水即平躺”与规律宫缩计时，安心静候宝宝发动。';
+  }
+
+  function escapeHtml(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  /* -------------------- Header Large Title Updater -------------------- */
+  function updateHeader() {
+    const info = getPregnancyInfo();
+    const name = state.profile.name || 'Fan';
+    const subEl = document.getElementById('headerSub');
+    const titleEl = document.getElementById('headerTitle');
+
+    const map = {
+      home:      { sub: formatTodayCN() + ' · ' + info.stage, title: '你好，' + name },
+      checkups:  { sub: '孕 10–40 周全流程', title: '产检时间线' },
+      tools:     { sub: '饮食 · 待产包 · 胎动 · 健康 · 宫缩', title: '实用工具' },
+      emergency: { sub: '产科急诊信号与一键呼叫', title: '安心应急卡' },
+      backup:    { sub: '本地离线保存 · 随时同步给家人', title: '备份与同步' }
+    };
+    const cfg = map[currentPage] || map.home;
+    subEl.textContent = cfg.sub;
+    titleEl.textContent = cfg.title;
+  }
+
+  /* -------------------- Toast & Clipboard -------------------- */
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+  }
+
+  function copyText(text, successMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast(successMsg || '已复制到剪贴板');
+      }).catch(() => fallbackCopy(text, successMsg));
+    } else {
+      fallbackCopy(text, successMsg);
+    }
+  }
+
+  function fallbackCopy(text, successMsg) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      ta.style.top = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      const ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast(ok ? (successMsg || '已复制到剪贴板') : '自动复制受限，请长按文本框手动全选复制');
+    } catch (e) {
+      showToast('自动复制受限，请长按文本框手动全选复制');
+    }
+  }
+
+  /* -------------------- UTF-8 Safe Base64 + Checksum -------------------- */
+  function fnv1aHex(str) {
+    let h = 0x811c9dc5;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = (h + ((h << 1) + (h << 4) + (h << 7) + (h << 8) + (h << 24))) >>> 0;
+    }
+    return h.toString(16).padStart(8, '0');
+  }
+
+  function utf8ToBase64(str) {
+    if (typeof TextEncoder !== 'undefined') {
+      const bytes = new TextEncoder().encode(str);
+      let bin = '';
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin);
+    }
+    return btoa(unescape(encodeURIComponent(str)));
+  }
+
+  function base64ToUtf8(b64) {
+    const bin = atob(b64);
+    if (typeof TextDecoder !== 'undefined') {
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder('utf-8').decode(bytes);
+    }
+    return decodeURIComponent(escape(bin));
+  }
+
+  function encodeSyncCode(dataObj) {
+    const clean = Object.assign({}, dataObj, { kickActive: null, contractionActive: null });
+    const json = JSON.stringify(clean);
+    const b64 = utf8ToBase64(json);
+    const sum = fnv1aHex(b64);
+    return SYNC_PREFIX + b64 + '#' + sum;
+  }
+
+  function decodeSyncCode(rawToken) {
+    const trimmed = (rawToken || '').trim().replace(/\s+/g, '');
+    if (!trimmed.startsWith(SYNC_PREFIX)) {
+      throw new Error('口令格式不对，应以 HYHH1: 开头');
+    }
+    const body = trimmed.slice(SYNC_PREFIX.length);
+    const hashIdx = body.lastIndexOf('#');
+    if (hashIdx <= 0) {
+      throw new Error('口令不完整，缺少末尾校验码，请确认完整复制');
+    }
+    const b64 = body.slice(0, hashIdx);
+    const sum = body.slice(hashIdx + 1);
+    if (fnv1aHex(b64) !== sum.toLowerCase()) {
+      throw new Error('口令校验未通过，可能漏复制了开头或结尾字符');
+    }
+    const jsonStr = base64ToUtf8(b64);
+    const parsed = JSON.parse(jsonStr);
+    if (!parsed || typeof parsed !== 'object' || !parsed.profile) {
+      throw new Error('口令内容无效');
+    }
+    return parsed;
+  }
+
+  /* -------------------- Render: Page 1 Home -------------------- */
+  function renderHome() {
+    const info = getPregnancyInfo();
+    updateHeader();
+
+    let weekText = '孕 ' + info.weeks + ' 周 + ' + info.days + ' 天';
+    let countdownText = '';
+    if (info.daysElapsed < 0) {
+      weekText = '静候好孕开启';
+      countdownText = '预产期：<strong>' + state.profile.edd + '</strong>';
+    } else if (info.daysRemaining > 0) {
+      countdownText = '距预产期还有 <strong>' + info.daysRemaining + '</strong> 天 · ' + state.profile.edd;
+    } else if (info.daysRemaining === 0) {
+      countdownText = '预产期就是今天 · <strong>' + state.profile.edd + '</strong>';
+    } else {
+      countdownText = '已超预产期 <strong>' + Math.abs(info.daysRemaining) + '</strong> 天，请遵医嘱评估';
+    }
+
+    document.getElementById('heroCard').innerHTML =
+      '<div class="hero-top">' +
+        '<div>' +
+          '<div class="hero-label">当前孕程</div>' +
+          '<div class="hero-week">' + weekText + '</div>' +
+        '</div>' +
+        '<span class="hero-pill">' + info.stage + '</span>' +
+      '</div>' +
+      '<div class="hero-countdown">' + countdownText + '</div>' +
+      '<div class="progress-wrap">' +
+        '<div class="progress-meta">' +
+          '<span>40 周孕程进度</span>' +
+          '<span>' + info.progressPct.toFixed(0) + '%</span>' +
+        '</div>' +
+        '<div class="progress-track"><div class="progress-fill" style="width:' + info.progressPct.toFixed(1) + '%"></div></div>' +
+      '</div>' +
+      '<div class="fruit-box">' +
+        '<div class="fruit-badge">' + info.fruit.icon + '</div>' +
+        '<div>' +
+          '<div class="fruit-title">宝宝现在像一颗「' + info.fruit.name + '」（' + info.fruit.size + '）</div>' +
+          '<div class="fruit-desc">' + info.fruit.desc + '</div>' +
+        '</div>' +
+      '</div>';
+
+    // Next pending checkup (clean, no nested box)
+    const nextCk = state.checkups.find(c => !c.done);
+    const nextWrap = document.getElementById('nextCheckupContainer');
+    const nextBadge = document.getElementById('nextCheckupBadge');
+    if (nextCk) {
+      let dateInfo = '尚未填写预约日期';
+      if (nextCk.date) {
+        const diff = Math.round((parseLocalDate(nextCk.date) - todayMidnight()) / 86400000);
+        if (diff > 0) dateInfo = '已预约 ' + nextCk.date + ' · 还有 ' + diff + ' 天';
+        else if (diff === 0) dateInfo = '已预约就是今天 · ' + nextCk.date;
+        else dateInfo = '预约日期 ' + nextCk.date;
+      }
+      nextBadge.textContent = nextCk.weekRange || '待完成';
+      nextWrap.innerHTML =
+        '<div class="next-checkup-name">' + escapeHtml(nextCk.title) + '</div>' +
+        '<div class="next-checkup-meta">' + escapeHtml(nextCk.brief || '') + '</div>' +
+        '<div class="next-checkup-date">' + escapeHtml(dateInfo) + '</div>' +
+        '<button class="btn btn-sm btn-soft btn-block" id="goToNextCheckupBtn">查看检查前注意事项与打卡</button>';
+      document.getElementById('goToNextCheckupBtn').onclick = () => switchPage('checkups');
+    } else {
+      nextBadge.textContent = '已全部完成';
+      nextWrap.innerHTML = '<div class="note-box-safe">所有内置产检节点都已打卡完成。如有临时复查，可在“产检”页新增记录。</div>';
+    }
+
+    document.getElementById('tipStageBadge').textContent = info.stage + '建议';
+    document.getElementById('dailyTipText').textContent = getStageTip(info);
+    const memoEl = document.getElementById('dailyMemoInput');
+    if (document.activeElement !== memoEl) {
+      memoEl.value = state.profile.dailyMemo || '';
+    }
+  }
+
+  /* -------------------- Render: Page 2 Checkups -------------------- */
+  function renderCheckups() {
+    const info = getPregnancyInfo();
+    const total = state.checkups.length;
+    const doneCount = state.checkups.filter(c => c.done).length;
+    document.getElementById('checkupSummaryTitle').textContent = '已完成 ' + doneCount + ' / ' + total + ' 项';
+
+    const listEl = document.getElementById('checkupList');
+    listEl.innerHTML = state.checkups.map((ck, idx) => {
+      const isCurrent = !ck.done && ck.minWeek && info.weeks >= (ck.minWeek - 1) && info.weeks <= (ck.maxWeek + 1);
+      let dateTag = '';
+      if (ck.date && !ck.done) {
+        const diff = Math.round((parseLocalDate(ck.date) - todayMidnight()) / 86400000);
+        if (diff > 0) dateTag = '<span class="badge badge-warn">还有 ' + diff + ' 天</span>';
+        else if (diff === 0) dateTag = '<span class="badge badge-danger">就是今天</span>';
+        else dateTag = '<span class="badge badge-muted">' + escapeHtml(ck.date) + '</span>';
+      }
+      const tipsHtml = (ck.tips && ck.tips.length)
+        ? '<button class="tips-toggle" data-toggle-tips="' + idx + '">' +
+            '<span>检查前注意事项</span><span class="tips-chev">' + SVG_ICONS.chevronDown + '</span>' +
+          '</button>' +
+          '<div class="tips-body" id="ckTips_' + idx + '"><ul>' +
+            ck.tips.map(t => '<li>' + escapeHtml(t) + '</li>').join('') +
+          '</ul></div>'
+        : '';
+
+      const deleteBtn = ck.custom
+        ? '<button class="del-btn" data-del-ck="' + idx + '" aria-label="删除此条">' + SVG_ICONS.close + '</button>'
+        : '';
+
+      return (
+        '<div class="checkup-card ' + (ck.done ? 'done' : '') + '">' +
+          '<div class="checkup-head">' +
+            '<button class="check-toggle" data-toggle-ck="' + idx + '" aria-label="切换完成状态">' +
+              '<span class="check-box">' + (ck.done ? '✓' : '') + '</span>' +
+            '</button>' +
+            '<div class="checkup-info">' +
+              '<div class="checkup-title-row">' +
+                '<span class="checkup-name">' + escapeHtml(ck.title) + '</span>' +
+                '<span class="badge badge-muted">' + escapeHtml(ck.weekRange || '自定义') + '</span>' +
+                (isCurrent ? '<span class="badge badge-accent">当前关注</span>' : '') +
+                dateTag +
+              '</div>' +
+              (ck.brief ? '<div class="checkup-brief">' + escapeHtml(ck.brief) + '</div>' : '') +
+            '</div>' +
+            deleteBtn +
+          '</div>' +
+          '<div class="checkup-controls">' +
+            '<div class="field" style="margin:0;">' +
+              '<label class="field-label">预约 / 检查日期</label>' +
+              '<input type="date" class="input" data-ck-date="' + idx + '" value="' + escapeHtml(ck.date || '') + '">' +
+            '</div>' +
+            '<div class="field" style="margin:0;">' +
+              '<label class="field-label">医生叮嘱 / 个人备注</label>' +
+              '<textarea class="textarea" style="min-height:64px;" data-ck-note="' + idx + '" placeholder="记录指标结果、医生建议或下次复查提醒...">' + escapeHtml(ck.note || '') + '</textarea>' +
+            '</div>' +
+            tipsHtml +
+          '</div>' +
+        '</div>'
+      );
+    }).join('');
+
+    listEl.querySelectorAll('[data-toggle-ck]').forEach(btn => {
+      btn.onclick = () => {
+        const i = Number(btn.getAttribute('data-toggle-ck'));
+        state.checkups[i].done = !state.checkups[i].done;
+        saveState();
+        renderCheckups();
+        renderHome();
+        showToast(state.checkups[i].done ? '已打卡完成' : '已设为待完成');
+      };
+    });
+
+    listEl.querySelectorAll('[data-ck-date]').forEach(inp => {
+      inp.onchange = () => {
+        const i = Number(inp.getAttribute('data-ck-date'));
+        state.checkups[i].date = inp.value;
+        saveState();
+        renderCheckups();
+        renderHome();
+      };
+    });
+
+    listEl.querySelectorAll('[data-ck-note]').forEach(ta => {
+      ta.oninput = () => {
+        const i = Number(ta.getAttribute('data-ck-note'));
+        state.checkups[i].note = ta.value;
+        saveState();
+      };
+    });
+
+    listEl.querySelectorAll('[data-toggle-tips]').forEach(btn => {
+      btn.onclick = () => {
+        const i = btn.getAttribute('data-toggle-tips');
+        const body = document.getElementById('ckTips_' + i);
+        const isOpen = body.classList.toggle('open');
+        btn.querySelector('span:first-child').textContent = isOpen ? '收起检查前注意事项' : '检查前注意事项';
+        btn.querySelector('.tips-chev').innerHTML = isOpen ? SVG_ICONS.chevronUp : SVG_ICONS.chevronDown;
+      };
+    });
+
+    listEl.querySelectorAll('[data-del-ck]').forEach(btn => {
+      btn.onclick = () => {
+        const i = Number(btn.getAttribute('data-del-ck'));
+        if (confirm('删除这条自定义产检记录？')) {
+          state.checkups.splice(i, 1);
+          saveState();
+          renderCheckups();
+          renderHome();
+        }
+      };
+    });
+  }
+
+  /* -------------------- Render: Tool 1 Diet -------------------- */
+  function renderDiet() {
+    const q = (document.getElementById('dietSearch').value || '').trim().toLowerCase();
+    const filtered = DIET_DATA.filter(item => {
+      if (dietFilterLevel !== 'all' && item.level !== dietFilterLevel) return false;
+      if (dietFilterCat !== 'all' && item.cat !== dietFilterCat) return false;
+      if (q && !(item.name.toLowerCase().includes(q) || item.note.toLowerCase().includes(q) || item.cat.includes(q))) return false;
+      return true;
+    });
+
+    document.getElementById('dietCountText').textContent = '共找到 ' + filtered.length + ' 项参考';
+    const listEl = document.getElementById('dietList');
+    if (filtered.length === 0) {
+      listEl.innerHTML = '<div class="empty-state">未搜到该食材。可尝试搜大类词，如“鱼”“茶”“奶”“补剂”。</div>';
+      return;
+    }
+
+    const levelMeta = {
+      green: { label: '放心吃', cls: 'badge-safe' },
+      amber: { label: '适量吃', cls: 'badge-warn' },
+      red:   { label: '严格忌口', cls: 'badge-danger' }
+    };
+
+    listEl.innerHTML = filtered.map(item => {
+      const m = levelMeta[item.level];
+      return (
+        '<div class="food-item">' +
+          '<div class="food-top">' +
+            '<span class="food-name">' + escapeHtml(item.name) + '</span>' +
+            '<span class="badge ' + m.cls + '">' + m.label + '</span>' +
+          '</div>' +
+          '<div class="food-note">' + escapeHtml(item.note) + '</div>' +
+        '</div>'
+      );
+    }).join('');
+  }
+
+  /* -------------------- Render: Tool 2 Hospital Bag -------------------- */
+  function renderBag() {
+    const total = state.bag.length;
+    const done = state.bag.filter(b => b.done).length;
+    const pct = total ? Math.round((done / total) * 100) : 0;
+    document.getElementById('bagProgressBadge').textContent = done + ' / ' + total + ' (' + pct + '%)';
+    document.getElementById('bagProgressFill').style.width = pct + '%';
+
+    const tabsEl = document.getElementById('bagCatTabs');
+    tabsEl.innerHTML = BAG_CATEGORIES.map(cat => {
+      const catItems = state.bag.filter(b => b.cat === cat);
+      const catDone = catItems.filter(b => b.done).length;
+      const active = cat === currentBagCat ? 'active' : '';
+      return '<button class="chip ' + active + '" data-bag-cat="' + escapeHtml(cat) + '">' + escapeHtml(cat) + ' ' + catDone + '/' + catItems.length + '</button>';
+    }).join('');
+
+    tabsEl.querySelectorAll('[data-bag-cat]').forEach(btn => {
+      btn.onclick = () => {
+        currentBagCat = btn.getAttribute('data-bag-cat');
+        renderBag();
+      };
+    });
+
+    const items = state.bag.filter(b => b.cat === currentBagCat);
+    const cardEl = document.getElementById('bagListCard');
+    if (items.length === 0) {
+      cardEl.innerHTML = '<div class="empty-state">此分类暂无物品，可在上方添加。</div>';
+      return;
+    }
+
+    cardEl.innerHTML =
+      '<div class="card-header" style="margin-bottom:4px;">' +
+        '<div class="card-title">' + escapeHtml(currentBagCat) + '</div>' +
+        '<span class="muted">轻点圆圈勾选</span>' +
+      '</div>' +
+      items.map(item => (
+        '<div class="bag-item ' + (item.done ? 'done' : '') + '">' +
+          '<button class="check-toggle" data-bag-toggle="' + escapeHtml(item.id) + '" aria-label="勾选">' +
+            '<span class="check-box">' + (item.done ? '✓' : '') + '</span>' +
+          '</button>' +
+          '<div class="bag-text">' + escapeHtml(item.text) + '</div>' +
+          '<button class="del-btn" data-bag-del="' + escapeHtml(item.id) + '" aria-label="删除">' + SVG_ICONS.close + '</button>' +
+        '</div>'
+      )).join('');
+
+    cardEl.querySelectorAll('[data-bag-toggle]').forEach(btn => {
+      btn.onclick = () => {
+        const id = btn.getAttribute('data-bag-toggle');
+        const found = state.bag.find(b => b.id === id);
+        if (found) {
+          found.done = !found.done;
+          saveState();
+          renderBag();
+        }
+      };
+    });
+
+    cardEl.querySelectorAll('[data-bag-del]').forEach(btn => {
+      btn.onclick = () => {
+        const id = btn.getAttribute('data-bag-del');
+        if (confirm('移除这项清单条目？')) {
+          state.bag = state.bag.filter(b => b.id !== id);
+          saveState();
+          renderBag();
+        }
+      };
+    });
+  }
+
+  /* -------------------- Render & Logic: Tool 3 Kick Counter -------------------- */
+  function getKickElapsedMs() {
+    const a = state.kickActive;
+    if (!a) return 0;
+    return a.elapsedMs + (a.running ? Math.max(0, Date.now() - a.lastResumeTs) : 0);
+  }
+
+  function formatMMSS(ms) {
+    const sec = Math.max(0, Math.floor(ms / 1000));
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+  }
+
+  function renderKick() {
+    const a = state.kickActive;
+    const badge = document.getElementById('kickStateBadge');
+    const clock = document.getElementById('kickClock');
+    const tapLabel = document.getElementById('kickTapLabel');
+    const pauseBtn = document.getElementById('kickPauseBtn');
+    const validEl = document.getElementById('kickValidCount');
+    const rawEl = document.getElementById('kickRawCount');
+
+    if (!a) {
+      badge.textContent = '待开始';
+      badge.className = 'badge badge-muted';
+      clock.textContent = '60:00';
+      tapLabel.textContent = '开始计时并记 1 次胎动';
+      pauseBtn.textContent = '暂停';
+      validEl.textContent = '0';
+      rawEl.textContent = '0';
+      document.getElementById('kickMergeHint').style.display = 'none';
+    } else {
+      const elapsed = getKickElapsedMs();
+      const remain = Math.max(0, 3600000 - elapsed);
+      clock.textContent = formatMMSS(remain);
+      validEl.textContent = String(a.validCount);
+      rawEl.textContent = String(a.rawCount);
+
+      if (remain === 0 && a.running) {
+        a.elapsedMs = 3600000;
+        a.running = false;
+        saveState();
+        showToast('1 小时计时已到，请点击“结束并保存”');
+      }
+
+      if (remain === 0) {
+        badge.textContent = '已满 1 小时';
+        badge.className = 'badge badge-accent';
+        tapLabel.textContent = '已满 1 小时，可保存记录';
+      } else if (a.running) {
+        badge.textContent = '计时中';
+        badge.className = 'badge badge-safe';
+        tapLabel.textContent = '宝宝动了一下（点此记录）';
+        pauseBtn.textContent = '暂停';
+      } else {
+        badge.textContent = '已暂停';
+        badge.className = 'badge badge-warn';
+        tapLabel.textContent = '继续计时并记 1 次';
+        pauseBtn.textContent = '继续';
+      }
+    }
+
+    document.getElementById('kickHistoryCount').textContent = state.kicks.length + ' 条';
+    const listEl = document.getElementById('kickHistoryList');
+    if (state.kicks.length === 0) {
+      listEl.innerHTML = '<div class="empty-state">还没有胎动记录。点上方按钮即可开始 1 小时数胎动。</div>';
+    } else {
+      listEl.innerHTML = state.kicks.map((k, idx) => (
+        '<div class="history-item">' +
+          '<div>' +
+            '<div class="history-main">有效胎动 ' + k.validCount + ' 次 <span class="badge ' + (k.validCount >= 3 ? 'badge-safe' : 'badge-warn') + '">' + (k.validCount >= 3 ? '达标参考' : '继续观察') + '</span></div>' +
+            '<div class="history-meta">' + formatDateTimeShort(k.startTs) + ' · 时长 ' + k.durationMin + ' 分钟 · 总触碰 ' + k.rawCount + ' 次</div>' +
+          '</div>' +
+          '<button class="del-btn" data-del-kick="' + idx + '" aria-label="删除">' + SVG_ICONS.close + '</button>' +
+        '</div>'
+      )).join('');
+
+      listEl.querySelectorAll('[data-del-kick]').forEach(btn => {
+        btn.onclick = () => {
+          const i = Number(btn.getAttribute('data-del-kick'));
+          if (confirm('删除这条胎动历史记录？')) {
+            state.kicks.splice(i, 1);
+            saveState();
+            renderKick();
+          }
+        };
+      });
+    }
+  }
+
+  function handleKickTap(forceCountNew) {
+    const now = Date.now();
+    if (!forceCountNew && now - lastKickTapMs < 900) {
+      showToast('防误触：已忽略连点');
+      return;
+    }
+    lastKickTapMs = now;
+
+    if (!state.kickActive) {
+      state.kickActive = {
+        startTs: now,
+        lastResumeTs: now,
+        elapsedMs: 0,
+        running: true,
+        validCount: 1,
+        rawCount: 1,
+        lastValidTs: now,
+        events: [{ ts: now, counted: true }]
+      };
+      saveState();
+      renderKick();
+      showToast('已开始 1 小时数胎动，记录第 1 次');
+      return;
+    }
+
+    const a = state.kickActive;
+    if (!a.running && getKickElapsedMs() < 3600000) {
+      a.running = true;
+      a.lastResumeTs = now;
+    }
+
+    const mergeOn = document.getElementById('kickMergeToggle').checked;
+    const within5Min = a.lastValidTs && (now - a.lastValidTs < 5 * 60 * 1000);
+    const hintEl = document.getElementById('kickMergeHint');
+
+    if (mergeOn && within5Min && !forceCountNew) {
+      a.rawCount += 1;
+      a.events.push({ ts: now, counted: false });
+      const secAgo = Math.max(1, Math.round((now - a.lastValidTs) / 1000));
+      hintEl.style.display = 'block';
+      hintEl.innerHTML =
+        '距上次有效胎动仅 ' + (secAgo < 60 ? secAgo + ' 秒' : Math.floor(secAgo / 60) + ' 分 ' + (secAgo % 60) + ' 秒') +
+        '，已自动合并为同一次连续动作。 ' +
+        '<button id="forceKickBtn" style="color:var(--accent);text-decoration:underline;font-weight:600;margin-left:4px;">仍单独计 1 次</button>';
+      document.getElementById('forceKickBtn').onclick = () => {
+        if (!state.kickActive || !state.kickActive.events.length) return;
+        const lastEv = state.kickActive.events[state.kickActive.events.length - 1];
+        if (!lastEv.counted) {
+          lastEv.counted = true;
+          state.kickActive.validCount += 1;
+          state.kickActive.lastValidTs = lastEv.ts;
+          saveState();
+          hintEl.style.display = 'none';
+          renderKick();
+          showToast('已单独计为有效胎动 +1');
+        }
+      };
+    } else {
+      a.rawCount += 1;
+      a.validCount += 1;
+      a.lastValidTs = now;
+      a.events.push({ ts: now, counted: true });
+      hintEl.style.display = 'none';
+      showToast('已记录有效胎动第 ' + a.validCount + ' 次');
+    }
+
+    saveState();
+    renderKick();
+  }
+
+  /* -------------------- Render: Tool 4 Health Log -------------------- */
+  function renderHealth() {
+    const dateEl = document.getElementById('hlDate');
+    if (!dateEl.value) dateEl.value = formatDateYMD(new Date());
+
+    const weights = state.health.filter(h => h.weight != null && h.weight !== '');
+    const deltaBadge = document.getElementById('hlDeltaBadge');
+    if (weights.length >= 2) {
+      const latest = Number(weights[0].weight);
+      const earliest = Number(weights[weights.length - 1].weight);
+      const diff = (latest - earliest).toFixed(1);
+      deltaBadge.style.display = 'inline-flex';
+      deltaBadge.textContent = '较首次 ' + (diff >= 0 ? '+' : '') + diff + ' kg';
+    } else {
+      deltaBadge.style.display = 'none';
+    }
+
+    const listEl = document.getElementById('hlHistoryList');
+    if (state.health.length === 0) {
+      listEl.innerHTML = '<div class="empty-state">暂无健康记录。每次产检或居家测量后可顺手记一笔。</div>';
+      return;
+    }
+
+    listEl.innerHTML = state.health.map((h, idx) => {
+      const parts = [];
+      let alertHtml = '';
+      if (h.weight) parts.push('体重 ' + h.weight + ' kg');
+      if (h.sys || h.dia) {
+        parts.push('血压 ' + (h.sys || '--') + '/' + (h.dia || '--') + ' mmHg');
+        if (Number(h.sys) >= 140 || Number(h.dia) >= 90) {
+          alertHtml += ' <span class="badge badge-danger">血压偏高注意复测</span>';
+        }
+      }
+      if (h.glucose) {
+        parts.push((h.glucoseType || '') + '血糖 ' + h.glucose + ' mmol/L');
+        const g = Number(h.glucose);
+        if ((h.glucoseType === '空腹' && g >= 5.1) || (h.glucoseType === '餐后1小时' && g >= 10.0) || (h.glucoseType === '餐后2小时' && g >= 8.5)) {
+          alertHtml += ' <span class="badge badge-warn">偏高留意</span>';
+        }
+      }
+      return (
+        '<div class="history-item">' +
+          '<div>' +
+            '<div class="history-main">' + escapeHtml(parts.join(' · ')) + alertHtml + '</div>' +
+            '<div class="history-meta">' + escapeHtml(h.date) + (h.note ? ' · ' + escapeHtml(h.note) : '') + '</div>' +
+          '</div>' +
+          '<button class="del-btn" data-del-hl="' + idx + '" aria-label="删除">' + SVG_ICONS.close + '</button>' +
+        '</div>'
+      );
+    }).join('');
+
+    listEl.querySelectorAll('[data-del-hl]').forEach(btn => {
+      btn.onclick = () => {
+        const i = Number(btn.getAttribute('data-del-hl'));
+        if (confirm('删除这条健康记录？')) {
+          state.health.splice(i, 1);
+          saveState();
+          renderHealth();
+        }
+      };
+    });
+  }
+
+  /* -------------------- Render & Logic: Tool 5 Contractions -------------------- */
+  function formatDurationShort(sec) {
+    if (sec == null || isNaN(sec)) return '--';
+    const m = Math.floor(sec / 60);
+    const s = Math.round(sec % 60);
+    if (m === 0) return s + ' 秒';
+    return m + ' 分 ' + s + ' 秒';
+  }
+
+  function renderContractions() {
+    const active = state.contractionActive;
+    const clock = document.getElementById('conClock');
+    const badge = document.getElementById('conStateBadge');
+    const btn = document.getElementById('conToggleBtn');
+
+    if (active) {
+      const elapsed = Date.now() - active.startTs;
+      clock.textContent = formatMMSS(elapsed);
+      badge.textContent = '宫缩进行中';
+      badge.className = 'badge badge-danger';
+      btn.textContent = '结束宫缩（保存本次）';
+      btn.style.background = 'var(--danger)';
+    } else {
+      clock.textContent = '00:00';
+      badge.textContent = '未计时';
+      badge.className = 'badge badge-muted';
+      btn.textContent = '开始宫缩';
+      btn.style.background = 'var(--accent)';
+    }
+
+    const recent = state.contractions.slice(0, 5);
+    if (recent.length > 0) {
+      const avgDur = recent.reduce((sum, c) => sum + c.durationSec, 0) / recent.length;
+      document.getElementById('conAvgDur').textContent = formatDurationShort(avgDur);
+      const withInt = recent.filter(c => c.intervalSec != null);
+      if (withInt.length > 0) {
+        const avgInt = withInt.reduce((sum, c) => sum + c.intervalSec, 0) / withInt.length;
+        document.getElementById('conAvgInt').textContent = formatDurationShort(avgInt);
+      } else {
+        document.getElementById('conAvgInt').textContent = '需 ≥2 次';
+      }
+    } else {
+      document.getElementById('conAvgDur').textContent = '--';
+      document.getElementById('conAvgInt').textContent = '--';
+    }
+
+    const listEl = document.getElementById('conHistoryList');
+    if (state.contractions.length === 0) {
+      listEl.innerHTML = '<div class="empty-state">暂无宫缩记录。孕晚期出现规律发紧疼痛时可在此计时。</div>';
+      return;
+    }
+
+    listEl.innerHTML = state.contractions.map((c, idx) => (
+      '<div class="history-item">' +
+        '<div>' +
+          '<div class="history-main">持续 ' + formatDurationShort(c.durationSec) +
+            (c.intervalSec != null ? ' · 间隔 ' + formatDurationShort(c.intervalSec) : ' · 首次记录') +
+          '</div>' +
+          '<div class="history-meta">' + formatDateTimeShort(c.startTs) + ' – ' + formatTimeHM(c.endTs) + '</div>' +
+        '</div>' +
+        '<button class="del-btn" data-del-con="' + idx + '" aria-label="删除">' + SVG_ICONS.close + '</button>' +
+      '</div>'
+    )).join('');
+
+    listEl.querySelectorAll('[data-del-con]').forEach(b => {
+      b.onclick = () => {
+        const i = Number(b.getAttribute('data-del-con'));
+        state.contractions.splice(i, 1);
+        saveState();
+        renderContractions();
+      };
+    });
+  }
+
+  /* -------------------- Render: Page 4 Emergency -------------------- */
+  function sanitizeTel(phone) {
+    return (phone || '').replace(/[^0-9+*#-]/g, '');
+  }
+
+  function renderEmergency() {
+    const em = state.emergency;
+    const container = document.getElementById('emergencyQuickCalls');
+
+    const rows = [];
+    rows.push(
+      '<div class="contact-call-row">' +
+        '<div class="contact-lead">' +
+          '<span class="contact-icon">' + SVG_ICONS.hospital + '</span>' +
+          '<div class="contact-call-info">' +
+            '<div class="contact-call-name">' + escapeHtml(em.hospitalName || '建档医院（尚未填写）') + '</div>' +
+            '<div class="contact-call-num">' + escapeHtml(em.hospitalAddr || '填写地址后可一键复制给网约车') + '</div>' +
+          '</div>' +
+        '</div>' +
+        (em.hospitalAddr
+          ? '<button class="btn btn-sm btn-outline" id="copyHospAddrBtn">复制</button>'
+          : '<button class="btn btn-sm btn-outline" data-open-em-edit="1">填写</button>') +
+      '</div>'
+    );
+
+    const contacts = [
+      { icon: SVG_ICONS.phone, name: '产科急诊 / 产房', phone: em.hospitalPhone },
+      { icon: SVG_ICONS.heart, name: em.husbandName || '姐夫 / 老公', phone: em.husbandPhone },
+      { icon: SVG_ICONS.users, name: em.familyName || '其他家人', phone: em.familyPhone }
+    ];
+
+    contacts.forEach(c => {
+      const tel = sanitizeTel(c.phone);
+      rows.push(
+        '<div class="contact-call-row">' +
+          '<div class="contact-lead">' +
+            '<span class="contact-icon">' + c.icon + '</span>' +
+            '<div class="contact-call-info">' +
+              '<div class="contact-call-name">' + escapeHtml(c.name) + '</div>' +
+              '<div class="contact-call-num">' + escapeHtml(c.phone || '未填写号码') + '</div>' +
+            '</div>' +
+          '</div>' +
+          (tel
+            ? '<a class="btn btn-sm btn-primary" href="tel:' + escapeHtml(tel) + '">拨打</a>'
+            : '<button class="btn btn-sm btn-outline" data-open-em-edit="1">填写</button>') +
+        '</div>'
+      );
+    });
+
+    if (em.medicalNote) {
+      rows.push('<div class="note-box-soft mt-8 mb-8"><strong>就诊备忘：</strong>' + escapeHtml(em.medicalNote) + '</div>');
+    }
+
+    rows.push(
+      '<button class="btn btn-danger btn-block mt-12" id="call120Btn">紧急情况拨打 120 急救</button>'
+    );
+
+    container.innerHTML = rows.join('');
+
+    const copyAddr = document.getElementById('copyHospAddrBtn');
+    if (copyAddr) copyAddr.onclick = () => copyText(em.hospitalAddr, '医院地址已复制');
+
+    container.querySelectorAll('[data-open-em-edit]').forEach(btn => {
+      btn.onclick = () => toggleEmergencyForm(true);
+    });
+
+    document.getElementById('call120Btn').onclick = () => {
+      if (confirm('确认立即拨打 120 急救电话？')) {
+        window.location.href = 'tel:120';
+      }
+    };
+
+    document.getElementById('emHospitalName').value = em.hospitalName || '';
+    document.getElementById('emHospitalAddr').value = em.hospitalAddr || '';
+    document.getElementById('emHospitalPhone').value = em.hospitalPhone || '';
+    document.getElementById('emHusbandName').value = em.husbandName || '姐夫 / 老公';
+    document.getElementById('emHusbandPhone').value = em.husbandPhone || '';
+    document.getElementById('emFamilyName').value = em.familyName || '家人备用';
+    document.getElementById('emFamilyPhone').value = em.familyPhone || '';
+    document.getElementById('emMedicalNote').value = em.medicalNote || '';
+  }
+
+  function toggleEmergencyForm(forceShow) {
+    const form = document.getElementById('emergencyEditForm');
+    const btn = document.getElementById('toggleEditEmergencyBtn');
+    const show = typeof forceShow === 'boolean' ? forceShow : form.style.display === 'none';
+    form.style.display = show ? 'block' : 'none';
+    btn.textContent = show ? '收起编辑' : '编辑信息';
+  }
+
+  /* -------------------- Render: Page 5 Backup & Sync -------------------- */
+  function buildWechatSummary() {
+    const info = getPregnancyInfo();
+    const name = state.profile.name || 'Fan';
+    const todayStr = formatDateYMD(new Date());
+    const nextCk = state.checkups.find(c => !c.done);
+    const doneCk = state.checkups.filter(c => c.done).length;
+    const bagDone = state.bag.filter(b => b.done).length;
+    const lastKick = state.kicks[0];
+    const lastHealth = state.health[0];
+
+    const lines = [
+      '【好孕护航 · ' + name + ' 的孕期近况（' + todayStr + '）】',
+      '• 当前孕周：孕 ' + info.weeks + ' 周 + ' + info.days + ' 天（' + info.stage + '，宝宝像' + info.fruit.name + '）',
+      '• 预产期：' + state.profile.edd + (info.daysRemaining >= 0 ? '（倒计时 ' + info.daysRemaining + ' 天）' : '（已超 ' + Math.abs(info.daysRemaining) + ' 天）'),
+      '• 产检进度：已完成 ' + doneCk + '/' + state.checkups.length + ' 项'
+    ];
+    if (nextCk) {
+      lines.push('• 下次产检：' + nextCk.title + (nextCk.date ? '（预约 ' + nextCk.date + '）' : '（建议 ' + nextCk.weekRange + '）'));
+    }
+    if (lastKick) {
+      lines.push('• 最近胎动：' + formatDateTimeShort(lastKick.startTs) + '，' + lastKick.durationMin + ' 分钟内有效胎动 ' + lastKick.validCount + ' 次');
+    } else {
+      lines.push('• 最近胎动：暂无记录');
+    }
+    if (lastHealth) {
+      const hp = [];
+      if (lastHealth.weight) hp.push('体重 ' + lastHealth.weight + 'kg');
+      if (lastHealth.sys || lastHealth.dia) hp.push('血压 ' + (lastHealth.sys || '-') + '/' + (lastHealth.dia || '-'));
+      if (lastHealth.glucose) hp.push((lastHealth.glucoseType || '') + '血糖 ' + lastHealth.glucose);
+      if (hp.length) lines.push('• 最近健康（' + lastHealth.date + '）：' + hp.join('，'));
+    }
+    lines.push('• 待产包进度：' + bagDone + '/' + state.bag.length + ' 项');
+    if (state.emergency.hospitalName) {
+      lines.push('• 建档医院：' + state.emergency.hospitalName + (state.emergency.hospitalPhone ? '（急诊 ' + state.emergency.hospitalPhone + '）' : ''));
+    }
+    return lines.join('\n');
+  }
+
+  function renderBackup() {
+    document.getElementById('wechatSummaryPreview').textContent = buildWechatSummary();
+    const info = getPregnancyInfo();
+    document.getElementById('backupProfileSummary').textContent =
+      '当前称呼：' + state.profile.name + ' ｜ 预产期：' + state.profile.edd +
+      ' ｜ 估算末次月经：' + formatDateYMD(info.lmp);
+  }
+
+  /* -------------------- Navigation & Modals -------------------- */
+  function switchPage(pageId) {
+    currentPage = pageId;
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    const target = document.getElementById('page-' + pageId);
+    if (target) target.classList.add('active');
+
+    document.querySelectorAll('.nav-item').forEach(n => {
+      n.classList.remove('active', 'active-emergency');
+      if (n.getAttribute('data-page') === pageId) {
+        n.classList.add(pageId === 'emergency' ? 'active-emergency' : 'active');
+      }
+    });
+
+    updateHeader();
+    if (pageId === 'home') renderHome();
+    if (pageId === 'checkups') renderCheckups();
+    if (pageId === 'tools') renderCurrentTool();
+    if (pageId === 'emergency') renderEmergency();
+    if (pageId === 'backup') renderBackup();
+
+    window.scrollTo(0, 0);
+  }
+
+  function switchTool(toolId) {
+    currentTool = toolId;
+    document.querySelectorAll('#toolTabs .pill-tab').forEach(t => {
+      t.classList.toggle('active', t.getAttribute('data-tool') === toolId);
+    });
+    document.querySelectorAll('.tool-panel').forEach(p => {
+      p.classList.toggle('active', p.id === 'tool-' + toolId);
+    });
+    renderCurrentTool();
+  }
+
+  function renderCurrentTool() {
+    if (currentTool === 'diet') renderDiet();
+    if (currentTool === 'bag') renderBag();
+    if (currentTool === 'kick') renderKick();
+    if (currentTool === 'health') renderHealth();
+    if (currentTool === 'contraction') renderContractions();
+  }
+
+  function openSettingsModal() {
+    document.getElementById('setNameInput').value = state.profile.name || 'Fan';
+    document.getElementById('setEddInput').value = state.profile.edd || '2027-07-01';
+    updateEddPreview();
+    document.getElementById('settingsModal').classList.add('open');
+  }
+
+  function updateEddPreview() {
+    const val = document.getElementById('setEddInput').value || '2027-07-01';
+    const info = getPregnancyInfo(val);
+    document.getElementById('setEddPreview').textContent =
+      '按此预产期推算：今日为孕 ' + info.weeks + ' 周 + ' + info.days + ' 天（' + info.stage + '），距离预产期 ' + info.daysRemaining + ' 天。';
+  }
+
+  function renderAll() {
+    updateHeader();
+    renderHome();
+    renderCheckups();
+    renderDiet();
+    renderBag();
+    renderKick();
+    renderHealth();
+    renderContractions();
+    renderEmergency();
+    renderBackup();
+  }
+
+  /* -------------------- Event Binding -------------------- */
+  function bindEvents() {
+    document.querySelectorAll('.nav-item').forEach(btn => {
+      btn.onclick = () => switchPage(btn.getAttribute('data-page'));
+    });
+
+    document.getElementById('quickKickBtn').onclick = () => {
+      switchPage('tools');
+      switchTool('kick');
+    };
+    document.getElementById('quickEmergencyBtn').onclick = () => switchPage('emergency');
+    document.getElementById('quickWechatBtn').onclick = () => {
+      copyText(buildWechatSummary(), '微信状态摘要已复制，快去发给姐夫吧');
+    };
+
+    document.getElementById('dailyMemoInput').oninput = (e) => {
+      state.profile.dailyMemo = e.target.value;
+      saveState();
+    };
+
+    document.getElementById('openSettingsBtn').onclick = openSettingsModal;
+    document.getElementById('openSettingsFromBackupBtn').onclick = openSettingsModal;
+    document.getElementById('closeSettingsBtn').onclick = () => document.getElementById('settingsModal').classList.remove('open');
+    document.getElementById('settingsModal').onclick = (e) => {
+      if (e.target.id === 'settingsModal') e.target.classList.remove('open');
+    };
+    document.getElementById('setEddInput').onchange = updateEddPreview;
+    document.getElementById('saveSettingsBtn').onclick = () => {
+      const name = (document.getElementById('setNameInput').value || '').trim() || 'Fan';
+      const edd = document.getElementById('setEddInput').value;
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(edd)) {
+        showToast('请选择有效的预产期日期');
+        return;
+      }
+      state.profile.name = name;
+      state.profile.edd = edd;
+      saveState();
+      document.getElementById('settingsModal').classList.remove('open');
+      renderAll();
+      showToast('设置已保存');
+    };
+
+    document.getElementById('openAddCheckupBtn').onclick = () => {
+      document.getElementById('newCkTitle').value = '';
+      document.getElementById('newCkWeek').value = '';
+      document.getElementById('newCkDate').value = '';
+      document.getElementById('newCkNote').value = '';
+      document.getElementById('addCheckupModal').classList.add('open');
+    };
+    document.getElementById('closeAddCheckupBtn').onclick = () => document.getElementById('addCheckupModal').classList.remove('open');
+    document.getElementById('addCheckupModal').onclick = (e) => {
+      if (e.target.id === 'addCheckupModal') e.target.classList.remove('open');
+    };
+    document.getElementById('saveNewCheckupBtn').onclick = () => {
+      const title = (document.getElementById('newCkTitle').value || '').trim();
+      if (!title) {
+        showToast('请填写项目名称');
+        return;
+      }
+      state.checkups.push({
+        id: 'ck_custom_' + Date.now(),
+        title: title,
+        weekRange: (document.getElementById('newCkWeek').value || '').trim() || '自定义复查',
+        brief: '自定义添加的产检或复查节点',
+        tips: [],
+        done: false,
+        date: document.getElementById('newCkDate').value || '',
+        note: (document.getElementById('newCkNote').value || '').trim(),
+        custom: true
+      });
+      saveState();
+      document.getElementById('addCheckupModal').classList.remove('open');
+      renderCheckups();
+      renderHome();
+      showToast('已添加到产检时间线');
+    };
+
+    document.querySelectorAll('#toolTabs .pill-tab').forEach(tab => {
+      tab.onclick = () => switchTool(tab.getAttribute('data-tool'));
+    });
+
+    document.getElementById('dietSearch').oninput = renderDiet;
+    document.querySelectorAll('#dietLevelFilters .chip').forEach(ch => {
+      ch.onclick = () => {
+        dietFilterLevel = ch.getAttribute('data-level');
+        document.querySelectorAll('#dietLevelFilters .chip').forEach(c => c.className = 'chip');
+        if (dietFilterLevel === 'green') ch.classList.add('active-safe');
+        else if (dietFilterLevel === 'amber') ch.classList.add('active-warn');
+        else if (dietFilterLevel === 'red') ch.classList.add('active-danger');
+        else ch.classList.add('active');
+        renderDiet();
+      };
+    });
+    document.querySelectorAll('#dietCatFilters .chip').forEach(ch => {
+      ch.onclick = () => {
+        dietFilterCat = ch.getAttribute('data-cat');
+        document.querySelectorAll('#dietCatFilters .chip').forEach(c => c.classList.remove('active'));
+        ch.classList.add('active');
+        renderDiet();
+      };
+    });
+
+    document.getElementById('bagAddItemBtn').onclick = () => {
+      const inp = document.getElementById('bagNewItemInput');
+      const txt = (inp.value || '').trim();
+      if (!txt) {
+        showToast('请输入物品名称');
+        return;
+      }
+      state.bag.push({ id: 'b_u_' + Date.now(), cat: currentBagCat, text: txt, done: false });
+      inp.value = '';
+      saveState();
+      renderBag();
+      showToast('已添加到「' + currentBagCat + '」');
+    };
+
+    document.getElementById('kickTapBtn').onclick = () => handleKickTap(false);
+    document.getElementById('kickPauseBtn').onclick = () => {
+      const a = state.kickActive;
+      if (!a) {
+        showToast('请先点击上方按钮开始计时');
+        return;
+      }
+      const now = Date.now();
+      if (a.running) {
+        a.elapsedMs += Math.max(0, now - a.lastResumeTs);
+        a.running = false;
+      } else if (a.elapsedMs < 3600000) {
+        a.lastResumeTs = now;
+        a.running = true;
+      }
+      saveState();
+      renderKick();
+    };
+    document.getElementById('kickUndoBtn').onclick = () => {
+      const a = state.kickActive;
+      if (!a || !a.events || a.events.length === 0) {
+        showToast('当前没有可撤销的记录');
+        return;
+      }
+      const popped = a.events.pop();
+      a.rawCount = Math.max(0, a.rawCount - 1);
+      if (popped.counted) {
+        a.validCount = Math.max(0, a.validCount - 1);
+        const prevValid = a.events.slice().reverse().find(e => e.counted);
+        a.lastValidTs = prevValid ? prevValid.ts : null;
+      }
+      document.getElementById('kickMergeHint').style.display = 'none';
+      saveState();
+      renderKick();
+      showToast('已撤销上一次点击');
+    };
+    document.getElementById('kickSaveBtn').onclick = () => {
+      const a = state.kickActive;
+      if (!a) {
+        showToast('当前没有进行中的计时');
+        return;
+      }
+      const elapsedMin = Math.max(1, Math.round(getKickElapsedMs() / 60000));
+      state.kicks.unshift({
+        startTs: a.startTs,
+        endTs: Date.now(),
+        durationMin: Math.min(60, elapsedMin),
+        validCount: a.validCount,
+        rawCount: a.rawCount
+      });
+      state.kickActive = null;
+      saveState();
+      renderKick();
+      showToast('胎动记录已保存');
+    };
+
+    document.getElementById('hlSaveBtn').onclick = () => {
+      const date = document.getElementById('hlDate').value || formatDateYMD(new Date());
+      const weight = document.getElementById('hlWeight').value.trim();
+      const sys = document.getElementById('hlSys').value.trim();
+      const dia = document.getElementById('hlDia').value.trim();
+      const glucose = document.getElementById('hlGlucose').value.trim();
+      const glucoseType = document.getElementById('hlGlucoseType').value;
+      const note = document.getElementById('hlNote').value.trim();
+
+      if (!weight && !sys && !dia && !glucose) {
+        showToast('请至少填写体重、血压或血糖中的一项');
+        return;
+      }
+      state.health.unshift({ date, weight, sys, dia, glucose, glucoseType, note, ts: Date.now() });
+      document.getElementById('hlWeight').value = '';
+      document.getElementById('hlSys').value = '';
+      document.getElementById('hlDia').value = '';
+      document.getElementById('hlGlucose').value = '';
+      document.getElementById('hlNote').value = '';
+      saveState();
+      renderHealth();
+      showToast('健康记录已保存');
+    };
+
+    document.getElementById('conToggleBtn').onclick = () => {
+      const now = Date.now();
+      if (!state.contractionActive) {
+        state.contractionActive = { startTs: now };
+        saveState();
+        renderContractions();
+      } else {
+        const startTs = state.contractionActive.startTs;
+        const durationSec = Math.max(1, Math.round((now - startTs) / 1000));
+        const prev = state.contractions[0];
+        const intervalSec = prev ? Math.max(1, Math.round((startTs - prev.startTs) / 1000)) : null;
+        state.contractions.unshift({ startTs, endTs: now, durationSec, intervalSec });
+        state.contractionActive = null;
+        saveState();
+        renderContractions();
+        showToast('已记录本次宫缩（持续 ' + formatDurationShort(durationSec) + '）');
+      }
+    };
+    document.getElementById('conClearBtn').onclick = () => {
+      if (state.contractions.length === 0) return;
+      if (confirm('清空所有宫缩记录？')) {
+        state.contractions = [];
+        state.contractionActive = null;
+        saveState();
+        renderContractions();
+        showToast('已清空宫缩记录');
+      }
+    };
+
+    document.getElementById('toggleEditEmergencyBtn').onclick = () => toggleEmergencyForm();
+    document.getElementById('emSaveBtn').onclick = () => {
+      state.emergency = {
+        hospitalName: document.getElementById('emHospitalName').value.trim(),
+        hospitalAddr: document.getElementById('emHospitalAddr').value.trim(),
+        hospitalPhone: document.getElementById('emHospitalPhone').value.trim(),
+        husbandName: document.getElementById('emHusbandName').value.trim() || '姐夫 / 老公',
+        husbandPhone: document.getElementById('emHusbandPhone').value.trim(),
+        familyName: document.getElementById('emFamilyName').value.trim() || '家人备用',
+        familyPhone: document.getElementById('emFamilyPhone').value.trim(),
+        medicalNote: document.getElementById('emMedicalNote').value.trim()
+      };
+      saveState();
+      toggleEmergencyForm(false);
+      renderEmergency();
+      showToast('应急联系卡已保存');
+    };
+
+    document.getElementById('copyWechatSummaryBtn').onclick = () => {
+      copyText(buildWechatSummary(), '微信状态摘要已复制');
+    };
+    document.getElementById('genSyncCodeBtn').onclick = () => {
+      try {
+        const token = encodeSyncCode(state);
+        document.getElementById('generatedSyncCode').textContent = token;
+        document.getElementById('generatedCodeWrap').style.display = 'block';
+        copyText(token, '同步口令已生成并复制');
+      } catch (e) {
+        showToast('生成口令失败：' + e.message);
+      }
+    };
+    document.getElementById('importSyncCodeBtn').onclick = () => {
+      const raw = document.getElementById('importSyncCodeInput').value;
+      if (!raw.trim()) {
+        showToast('请先粘贴同步口令');
+        return;
+      }
+      try {
+        const parsed = decodeSyncCode(raw);
+        const ckDone = Array.isArray(parsed.checkups) ? parsed.checkups.filter(c => c.done).length : 0;
+        const kickLen = Array.isArray(parsed.kicks) ? parsed.kicks.length : 0;
+        const msg = '校验成功！将还原为：\n称呼：' + (parsed.profile.name || 'Fan') +
+          '\n预产期：' + (parsed.profile.edd || '') +
+          '\n已完成产检：' + ckDone + ' 项，胎动记录：' + kickLen + ' 条\n\n确认覆盖当前设备数据吗？';
+        if (confirm(msg)) {
+          state = mergeWithDefault(parsed);
+          saveState();
+          document.getElementById('importSyncCodeInput').value = '';
+          renderAll();
+          showToast('全部数据已无损还原');
+        }
+      } catch (e) {
+        showToast(e.message || '口令解析失败');
+      }
+    };
+
+    document.getElementById('exportJsonBtn').onclick = () => {
+      try {
+        const clean = Object.assign({}, state, { kickActive: null, contractionActive: null });
+        const blob = new Blob([JSON.stringify(clean, null, 2)], { type: 'application/json;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = '好孕护航备份-' + (state.profile.name || 'Fan') + '-' + formatDateYMD(new Date()).replace(/-/g, '') + '.json';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+        showToast('已尝试导出 JSON 备份文件');
+      } catch (e) {
+        showToast('当前环境不支持文件下载，请使用上方“同步口令”');
+      }
+    };
+
+    document.getElementById('importJsonTriggerBtn').onclick = () => {
+      document.getElementById('importJsonFile').click();
+    };
+    document.getElementById('importJsonFile').onchange = (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || ''));
+          if (!parsed || typeof parsed !== 'object' || !parsed.profile) {
+            throw new Error('不是有效的《好孕护航》备份文件');
+          }
+          if (confirm('确认用该备份文件还原数据（预产期：' + (parsed.profile.edd || '') + '）？')) {
+            state = mergeWithDefault(parsed);
+            saveState();
+            renderAll();
+            showToast('JSON 备份还原成功');
+          }
+        } catch (err) {
+          showToast('导入失败：' + (err.message || '文件格式错误'));
+        }
+        e.target.value = '';
+      };
+      reader.readAsText(file, 'utf-8');
+    };
+  }
+
+  /* -------------------- Live Timer Ticker -------------------- */
+  setInterval(() => {
+    if (state.kickActive && state.kickActive.running && currentPage === 'tools' && currentTool === 'kick') {
+      renderKick();
+    }
+    if (state.contractionActive && currentPage === 'tools' && currentTool === 'contraction') {
+      renderContractions();
+    }
+  }, 1000);
+
+  /* -------------------- Init -------------------- */
+  bindEvents();
+  renderAll();
+})();
+</script>
+</body>
+</html>
